@@ -411,3 +411,8 @@ a.byline-name:hover{color:var(--red)}
 .eds-list a{font-family:'Merriweather',serif;font-weight:700;color:var(--text);text-decoration:none}
 .eds-list a:hover{color:var(--red)}
 .eds-meta{color:var(--text-faint);font-size:.82rem;margin-top:.2rem}
+
+/* Picture credit under a story's main photo */
+.photo-credit{margin:-1.2rem 0 1.6rem;font-size:.78rem;line-height:1.5;color:var(--text-faint)}
+.photo-credit a{color:var(--text-soft);text-decoration:underline;text-underline-offset:2px}
+.photo-credit a:hover{color:var(--red)}
