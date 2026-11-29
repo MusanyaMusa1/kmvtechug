@@ -16,11 +16,13 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/east-africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
@@ -88,7 +90,6 @@
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rwanda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-musah-media</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elon-musk</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/court</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mexico</loc></url>
@@ -99,7 +100,6 @@
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/yemen</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/starlink</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ebola</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/succession</loc></url>
@@ -192,6 +192,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/google-halts-construction-of-belgian-ai-data-centre-amid-legal-row</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kenyan-politicians-rising-support-among-youth-sparks-presidential-bid-questions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/accountability-in-focus-as-ex-president-dutertes-drug-war-murder-trial-prepares-</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/netanyahu-proposes-unity-government-deal-with-rival-eisenkot-bbc-reports</loc></url>
