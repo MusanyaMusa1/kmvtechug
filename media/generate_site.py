@@ -651,6 +651,7 @@ def build_article(a, articles):
   {corrections_html(a)}
   {lang_note}
   <div class="article-media" aria-hidden="true">{image_tag(a, depth="../", priority=True, sizes=SIZES_ARTICLE)}&#128247; {a.get("image_alt", "")}</div>
+  {photo_credit_html(a)}
   {youtube_embed_html(a) or ""}
   <div class="article-body">
 {body_html}
@@ -1709,6 +1710,30 @@ AUTHOR_STORIES = {}  # web name -> that author's stories, newest first (only aut
 
 def esc(text):
     return _html.escape(str(text), quote=True)
+
+
+def photo_credit_html(a):
+    """The credit line under a story's main picture: who took it, where it came from, its licence, and whether it
+    is only an illustration. Nothing is shown unless the story has a credit. Links are only used for secure web
+    addresses, and every piece of text is escaped."""
+    credit = str(a.get("image_credit") or "").strip()
+    if not credit:
+        return ""
+
+    def link(url, text):
+        url = str(url or "").strip()
+        if url.startswith("https://") and " " not in url and '"' not in url and "<" not in url:
+            return f'<a href="{esc(url)}" target="_blank" rel="noopener nofollow">{esc(text)}</a>'
+        return esc(text)
+
+    parts = []
+    if a.get("image_illustrative"):
+        parts.append("Illustrative image.")
+    parts.append(f"Photo: {link(a.get('image_credit_url'), credit)}")
+    licence = str(a.get("image_license") or "").strip()
+    if licence:
+        parts.append(f"&middot; {link(a.get('image_license_url'), licence)}")
+    return '<p class="photo-credit">' + " ".join(parts) + "</p>"
 
 
 def safe_json(obj):
