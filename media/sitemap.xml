@@ -17,14 +17,20 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/governance</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/migration</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
@@ -64,13 +70,11 @@
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/brazil</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/egypt</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
@@ -132,7 +136,6 @@
   <url><loc>https://kmvtechug.app/media/topic/death</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/official-burial</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/poland</loc></url>
@@ -142,7 +145,6 @@
   <url><loc>https://kmvtechug.app/media/topic/sam-mugumya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/igg</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/chris-baryomunsi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/charles-matovu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/burial</loc></url>
@@ -196,6 +198,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/kim-jong-un-set-to-visit-china-for-summit-with-xi-jinping</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/senegal-president-threatens-parliament-dissolution-amid-stalled-22bn-imf-deal</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/india-tables-revised-bill-to-expand-parliament-and-redraw-electoral-map</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/spains-conservative-party-celebrates-election-victory-amid-coalition-questions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/survivors-recount-treacherous-atlantic-migration-route-to-canary-islands</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/barbecue-restaurant-boom-highlights-wealth-influx-in-north-korea-bbc-reports</loc></url>
