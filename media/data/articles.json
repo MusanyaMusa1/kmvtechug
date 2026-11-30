@@ -825,8 +825,8 @@
     "language": "en",
     "author": "King Musah Media News Desk",
     "date": "2026-11-29",
-    "breaking": true,
-    "featured": true,
+    "breaking": false,
+    "featured": false,
     "excerpt": "Uganda’s economy expanded by 6.4 percent in the 2025/26 financial year to Shs250.4 trillion, according to the Ministry of Finance. Public debt, however, rose to 54 percent of GDP, above the government’s preferred ceiling of 50 percent.",
     "image_alt": "Finance Minister Henry Musasizi speaking on Uganda’s economic performance",
     "content": [
