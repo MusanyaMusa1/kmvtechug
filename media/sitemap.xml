@@ -17,6 +17,9 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
@@ -79,9 +82,7 @@
   <url><loc>https://kmvtechug.app/media/topic/kcca</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/thomas-tayebwa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/concert</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-oyo</loc></url>
@@ -156,7 +157,6 @@
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tooro-kingdom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/coronation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/karuziika-palace</loc></url>
@@ -194,6 +194,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/beach-boys-co-founder-mike-love-dies-at-85</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/magnitude-50-earthquake-strikes-los-angeles-region</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/switzerland-approves-plan-to-relax-strict-arms-export-regulations</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/costa-rica-denies-entry-to-un-special-rapporteur-francesca-albanese</loc></url>
