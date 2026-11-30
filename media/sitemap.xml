@@ -16,6 +16,9 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cost-of-living</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bank-of-uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tourism</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
@@ -23,7 +26,6 @@
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
@@ -100,7 +102,6 @@
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-oyo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fort-portal</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bank-of-uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rwanda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-musah-media</loc></url>
@@ -198,6 +199,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/ugandas-inflation-hits-72-in-november-highest-in-over-three-years</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/muhoozi-breaks-ground-for-jinjas-first-five-star-hotel-credits-peace-for-mega-in</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kim-jong-un-set-to-visit-china-for-summit-with-xi-jinping</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/senegal-president-threatens-parliament-dissolution-amid-stalled-22bn-imf-deal</loc></url>
