@@ -17,10 +17,17 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/african-football</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/morocco</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/senegal</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/judiciary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
@@ -42,21 +49,18 @@
   <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/governance</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/migration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rugby</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
@@ -144,7 +148,6 @@
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/poland</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/judiciary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entebbe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sam-mugumya</loc></url>
@@ -202,6 +205,10 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/morocco-and-senegal-lead-nominations-for-african-football-awards</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/content-creators-visit-burkina-faso-despite-travel-warnings-bbc-reports</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/former-philippine-president-duterte-pleads-not-guilty-as-trial-opens</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-judge-pauses-scheduled-execution-of-fort-hood-attacker</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/russian-tourist-killed-in-south-africa-hippo-attack</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ghana-restricts-bank-withdrawals-following-cyber-attack-on-financial-system</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/spains-election-reflects-broader-political-shifts-across-europe</loc></url>
