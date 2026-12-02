@@ -17,6 +17,9 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/west-bank</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
@@ -33,7 +36,6 @@
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/agriculture</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/african-football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/morocco</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/senegal</loc></url>
@@ -130,7 +132,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ebola</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/succession</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/texas</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
@@ -209,6 +210,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nvidia-ceo-jensen-huang-criticized-by-republicans-after-hearing-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-envoy-condemns-arson-attacks-on-west-bank-churches</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/jose-chameleone-dies-at-47-days-before-25-year-anniversary-concert</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/sabastian-sawes-sub-two-hour-marathon-named-world-athletics-moment-of-the-year</loc></url>
