@@ -16,6 +16,13 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/chris-baryomunsi</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/public-health</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kabaka</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
@@ -47,7 +54,6 @@
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bobi-wine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
@@ -64,9 +70,7 @@
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/governance</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/migration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rugby</loc></url>
@@ -84,7 +88,6 @@
   <url><loc>https://kmvtechug.app/media/topic/local-government</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/accountability</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
@@ -158,7 +161,6 @@
   <url><loc>https://kmvtechug.app/media/topic/sam-mugumya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/igg</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/chris-baryomunsi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/charles-matovu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/burial</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/busiro-south</loc></url>
@@ -210,6 +212,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/government-drafting-alcohol-control-bill-to-protect-health-and-industry</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/museveni-warns-against-complacency-as-uganda-records-34000-new-hiv-infections</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/pff-demands-museveni-apologise-to-kabaka-over-buganda-anthem-remarks</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/obama-and-clinton-lead-tributes-following-passing-of-investor-warren-buffett</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nvidia-ceo-jensen-huang-criticized-by-republicans-after-hearing-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-envoy-condemns-arson-attacks-on-west-bank-churches</loc></url>
