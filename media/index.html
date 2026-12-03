@@ -14,6 +14,120 @@
   <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin/>
   <meta name="google-adsense-account" content="ca-pub-2106771751457148"/>
   <link rel="preload" as="image" href="assets/images/chameleones-manager-recounts-final-hours-as-family-releases-burial-programme.jpg" imagesrcset="assets/img-resized/chameleones-manager-recounts-final-hours-as-family-releases-burial-programme-480.webp 480w, assets/images/chameleones-manager-recounts-final-hours-as-family-releases-burial-programme.jpg 800w" imagesizes="(max-width: 800px) 100vw, 600px" fetchpriority="high"/>
+  <script>
+    (function () {
+      try {
+        var kampalaDate = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Africa/Kampala', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).format(new Date());
+        if (kampalaDate === '2026-12-03') document.documentElement.classList.add('idpd-day');
+      } catch (e) { /* Keep the original homepage if date detection is unavailable. */ }
+    }());
+  </script>
+  <style id="idpd-homepage-theme">
+    /* Homepage-only commemorative treatment. No shared stylesheet or scripts are changed. */
+    html.idpd-day {
+      --red: #8878ff;
+      --orange: #50ddc5;
+      --bg: #080f20;
+      --bg-elev: #111c32;
+      --bg-elev-2: #172640;
+      --text: #f7f8ff;
+      --text-soft: rgba(235,240,255,.76);
+      --text-faint: rgba(220,229,255,.56);
+      --border: rgba(174,184,255,.16);
+      --nav-bg: rgba(8,15,32,.96);
+    }
+    html.idpd-day nav { border-bottom-color: rgba(136,120,255,.34); }
+    html.idpd-day .ticker-wrap { background: #5146a8; }
+    html.idpd-day .ticker-label { background: #342d72; }
+    html.idpd-day .nav-links a:hover,
+    html.idpd-day .nav-links a.active { color: #a99fff; }
+    html.idpd-day .nav-cta { background: #6d5ce8 !important; }
+    html.idpd-day .story-card:hover,
+    html.idpd-day .content-card:hover,
+    html.idpd-day .platform:hover { border-color: rgba(136,120,255,.55); }
+    html.idpd-day .perf-card { border-top-color: #50ddc5; }
+    html.idpd-day .contact-sec {
+      background: linear-gradient(125deg,#343078 0%,#1a4961 100%);
+    }
+    html.idpd-day .cat-pill:hover,
+    html.idpd-day .cat-pill.active { background:#6558cf; border-color:#6558cf; }
+    html.idpd-day .idpd-hero {
+      display: grid;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      grid-template-columns: minmax(0,1.12fr) minmax(260px,.88fr);
+      align-items: center;
+      gap: clamp(1.5rem,4vw,4rem);
+      margin-top: 104px;
+      padding: clamp(2.3rem,5vw,4.8rem) 7vw;
+      color: #f8f9ff;
+      background:
+        radial-gradient(ellipse at 82% 20%,rgba(80,221,197,.20),transparent 35%),
+        radial-gradient(ellipse at 12% 100%,rgba(136,120,255,.24),transparent 42%),
+        linear-gradient(120deg,#101b38 0%,#171d43 54%,#12384a 100%);
+      border-bottom: 1px solid rgba(190,197,255,.18);
+    }
+    html.idpd-day .idpd-hero::before,
+    html.idpd-day .idpd-hero::after {
+      content:""; position:absolute; z-index:-1; border:1px solid rgba(255,255,255,.09);
+      border-radius:50%; pointer-events:none;
+    }
+    html.idpd-day .idpd-hero::before { width:420px;height:420px;right:5%;top:-270px; }
+    html.idpd-day .idpd-hero::after { width:300px;height:300px;right:18%;bottom:-245px; }
+    html.idpd-day .idpd-copy { max-width:720px; }
+    html.idpd-day .idpd-kicker {
+      display:inline-flex; align-items:center; gap:.65rem; margin-bottom:1.2rem;
+      color:#b9f7ec; font-size:.72rem; font-weight:700; letter-spacing:.14em;
+      line-height:1.5; text-transform:uppercase;
+    }
+    html.idpd-day .idpd-kicker::before { content:""; width:28px;height:2px;background:#50ddc5; }
+    html.idpd-day .idpd-title {
+      max-width:760px; margin:0; color:#fff;
+      font-family:'Merriweather',serif; font-size:clamp(2.2rem,5.2vw,4.6rem);
+      font-weight:900; letter-spacing:-.045em; line-height:1.08;
+    }
+    html.idpd-day .idpd-title em { color:#9cebdd; font-style:normal; }
+    html.idpd-day .idpd-description {
+      max-width:650px; margin:1.25rem 0 1.45rem; color:rgba(244,247,255,.82);
+      font-size:clamp(.98rem,1.35vw,1.12rem); line-height:1.8;
+    }
+    html.idpd-day .idpd-principles { display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem; }
+    html.idpd-day .idpd-principles span {
+      padding:.48rem .78rem; border:1px solid rgba(202,211,255,.28); border-radius:99px;
+      color:#e6e9ff; background:rgba(255,255,255,.055); font-size:.76rem;font-weight:600;
+    }
+    html.idpd-day .idpd-link {
+      display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.15rem;
+      border-radius:6px;background:#a9f1e5;color:#102c36;text-decoration:none;
+      font-size:.88rem;font-weight:800;transition:transform .2s,background .2s;
+    }
+    html.idpd-day .idpd-link:hover { transform:translateY(-2px);background:#c6fff5; }
+    html.idpd-day .idpd-art { width:100%;max-width:470px;justify-self:center; }
+    html.idpd-day .idpd-art svg { display:block;width:100%;height:auto;overflow:visible; }
+    html.idpd-day .idpd-art figcaption {
+      margin-top:.6rem;text-align:center;color:rgba(235,241,255,.66);font-size:.72rem;letter-spacing:.04em;
+    }
+    html.idpd-day #top-story { padding-top:34px !important; }
+    html.idpd-day .sec-tag { color:#a99fff; }
+    html.idpd-day .view-all { color:#a99fff; }
+    html.idpd-day :focus-visible { outline-color:#50ddc5; }
+    @media (max-width:800px) {
+      html.idpd-day .idpd-hero { grid-template-columns:1fr; gap:1.6rem; padding:2.3rem 6vw 2rem; }
+      html.idpd-day .idpd-art { max-width:340px; }
+      html.idpd-day #top-story { padding-top:28px !important; }
+    }
+    @media (max-width:480px) {
+      html.idpd-day .idpd-kicker { font-size:.64rem; letter-spacing:.09em; }
+      html.idpd-day .idpd-title { font-size:clamp(2.05rem,11vw,3rem); }
+      html.idpd-day .idpd-principles span { font-size:.7rem; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      html.idpd-day .idpd-link { transition:none; }
+    }
+  </style>
   <link rel="stylesheet" href="assets/css/style.css?v=20261202190601"/>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -55,6 +169,51 @@
   <span class="ticker-label">Breaking</span>
   <div class="ticker-track"><a href="stories/chameleones-manager-recounts-final-hours-as-family-releases-burial-programme">Chameleone’s Manager Recounts Final Hours as Family Releases Burial Programme</a><a href="stories/government-drafting-alcohol-control-bill-to-protect-health-and-industry">Government Drafting Alcohol Control Bill to Protect Health and Industry</a><a href="stories/museveni-warns-against-complacency-as-uganda-records-34000-new-hiv-infections">Museveni Warns Against Complacency as Uganda Records 34,000 New HIV Infections</a><a href="stories/pff-demands-museveni-apologise-to-kabaka-over-buganda-anthem-remarks">PFF Demands Museveni Apologise to Kabaka Over Buganda Anthem Remarks</a><a href="stories/jose-chameleone-dies-at-47-days-before-25-year-anniversary-concert">Jose Chameleone Dies at 47 Days Before 25-Year Anniversary Concert</a><a href="stories/chameleones-manager-recounts-final-hours-as-family-releases-burial-programme">Chameleone’s Manager Recounts Final Hours as Family Releases Burial Programme</a><a href="stories/government-drafting-alcohol-control-bill-to-protect-health-and-industry">Government Drafting Alcohol Control Bill to Protect Health and Industry</a><a href="stories/museveni-warns-against-complacency-as-uganda-records-34000-new-hiv-infections">Museveni Warns Against Complacency as Uganda Records 34,000 New HIV Infections</a><a href="stories/pff-demands-museveni-apologise-to-kabaka-over-buganda-anthem-remarks">PFF Demands Museveni Apologise to Kabaka Over Buganda Anthem Remarks</a><a href="stories/jose-chameleone-dies-at-47-days-before-25-year-anniversary-concert">Jose Chameleone Dies at 47 Days Before 25-Year Anniversary Concert</a></div>
 </div>
+
+<section class="idpd-hero" aria-labelledby="idpd-title" aria-label="International Day of Persons with Disabilities">
+  <div class="idpd-copy">
+    <span class="idpd-kicker">3 December 2026 &nbsp;·&nbsp; International Day of Persons with Disabilities</span>
+    <h1 class="idpd-title" id="idpd-title">Nothing about us, <em>without us.</em></h1>
+    <p class="idpd-description">Today, we recognise the rights, voices, leadership and contributions of persons with disabilities — and renew the call to remove barriers to equal participation in every part of society.</p>
+    <div class="idpd-principles" aria-label="Core principles">
+      <span>Dignity</span><span>Accessibility</span><span>Equal opportunity</span><span>Participation</span>
+    </div>
+    <a class="idpd-link" href="#latest">Explore the latest stories <span aria-hidden="true">&#8594;</span></a>
+  </div>
+  <figure class="idpd-art">
+    <svg viewBox="0 0 520 390" role="img" aria-labelledby="idpd-art-title idpd-art-desc" xmlns="http://www.w3.org/2000/svg">
+      <title id="idpd-art-title">People participating together</title>
+      <desc id="idpd-art-desc">A welcoming illustration of people with different access needs sharing the same space, including a wheelchair user.</desc>
+      <defs>
+        <linearGradient id="idpd-orbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b91ff"/><stop offset="1" stop-color="#50ddc5"/></linearGradient>
+        <linearGradient id="idpd-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26386b"/><stop offset="1" stop-color="#1b5361"/></linearGradient>
+      </defs>
+      <circle cx="260" cy="188" r="158" fill="url(#idpd-panel)" opacity=".9"/>
+      <circle cx="260" cy="188" r="158" fill="none" stroke="url(#idpd-orbit)" stroke-width="2" opacity=".8"/>
+      <circle cx="260" cy="188" r="128" fill="none" stroke="#d9e4ff" stroke-opacity=".17" stroke-dasharray="5 9"/>
+      <circle cx="103" cy="117" r="8" fill="#50ddc5"/><circle cx="405" cy="100" r="6" fill="#b6aaff"/><circle cx="407" cy="280" r="9" fill="#50ddc5"/>
+      <!-- Person standing -->
+      <circle cx="190" cy="115" r="23" fill="#f0bd9b"/>
+      <path d="M165 149 Q190 135 215 149 L229 235 Q190 251 151 235Z" fill="#9b91ff"/>
+      <path d="M164 165 L128 218 M216 165 L244 210" stroke="#f0bd9b" stroke-width="13" stroke-linecap="round"/>
+      <path d="M169 235 L161 304 M211 235 L221 304" stroke="#f0bd9b" stroke-width="15" stroke-linecap="round"/>
+      <path d="M144 311 L176 311 M205 311 L237 311" stroke="#d8e1ff" stroke-width="10" stroke-linecap="round"/>
+      <!-- Wheelchair user -->
+      <circle cx="310" cy="135" r="22" fill="#b97858"/>
+      <path d="M286 165 Q310 151 332 166 L346 218 L294 226Z" fill="#50ddc5"/>
+      <path d="M302 217 L342 236 L361 224" fill="none" stroke="#b97858" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="323" cy="277" r="43" fill="none" stroke="#d8e1ff" stroke-width="8"/>
+      <circle cx="323" cy="277" r="5" fill="#d8e1ff"/>
+      <path d="M340 223 L365 260 L345 260 M294 220 L275 257 L308 257" fill="none" stroke="#d8e1ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M278 169 L257 207 M331 169 L352 202" stroke="#b97858" stroke-width="12" stroke-linecap="round"/>
+      <!-- Shared conversation mark -->
+      <rect x="205" y="35" width="112" height="42" rx="21" fill="#f4f6ff" fill-opacity=".12" stroke="#d9e4ff" stroke-opacity=".45"/>
+      <circle cx="235" cy="56" r="4" fill="#50ddc5"/><circle cx="260" cy="56" r="4" fill="#b6aaff"/><circle cx="285" cy="56" r="4" fill="#50ddc5"/>
+      <path d="M172 340 Q260 360 350 340" fill="none" stroke="#50ddc5" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    </svg>
+    <figcaption>Rights. Representation. Participation.</figcaption>
+  </figure>
+</section>
 
 <section class="sec" id="top-story" aria-label="Top story" style="padding-top:150px">
   <div class="sec-header"><div class="sec-header-text"><span class="sec-tag">Top Story</span><h2 class="sec-title">Entertainment Spotlight</h2></div></div>
