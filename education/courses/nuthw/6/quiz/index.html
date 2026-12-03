@@ -191,7 +191,11 @@ function gradeQuiz(e) {
   res.innerHTML = '<p class="qscore">Score: ' + score + '% (' + correct + ' of ' + blocks.length + ' correct)</p><p>' +
     (score >= 70 ? 'You passed this module quiz. The pass mark is 70%.' : 'The pass mark is 70%. Review the lessons and the module summary, then try again.') + '</p>';
   res.scrollIntoView({behavior: 'smooth', block: 'nearest'});
-  if (typeof saveQuizScore === 'function') saveQuizScore('NUTHW', 6, score);
+  if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('NUTHW', 6, correct, blocks.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('NUTHW', 6);
+    });
+  }
   return false;
 }
 </script>
@@ -289,5 +293,5 @@ function tTheme() {
     localStorage.setItem('kmv-theme',next);
   };
 })();
-</script><a class="mobile-next" href="/education/courses/nuthw/6/1/2/">Next Lesson →</a></body>
+</script><a class="mobile-next" href="/education/courses/nuthw/complete/">Next Lesson →</a></body>
 </html>

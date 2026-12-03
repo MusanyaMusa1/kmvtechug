@@ -194,7 +194,11 @@ function gradeQuiz(e) {
   const res = document.getElementById('quizResult');
   res.style.display = 'block';
   res.innerHTML = '<p><strong>Score: ' + score + '%</strong> (' + correct + ' of ' + blocks.length + ' correct)</p>';
-  if (typeof saveQuizScore === 'function') saveQuizScore('MHWP', 3, score);
+  if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('MHWP', 3, correct, blocks.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('MHWP', 6);
+    });
+  }
   return false;
 }
 </script>
@@ -292,5 +296,5 @@ function tTheme() {
     localStorage.setItem('kmv-theme',next);
   };
 })();
-</script><a class="mobile-next" href="/education/courses/mhwp/3/1/2/">Next Lesson →</a></body>
+</script><a class="mobile-next" href="/education/courses/mhwp/4/1/1/">Next Lesson →</a></body>
 </html>

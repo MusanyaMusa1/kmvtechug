@@ -424,7 +424,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text-1);l
         fb.textContent = (ok ? 'Correct. ' : 'Not quite. ') + (QFB[i] || '');
       });
       const pct = Math.round(100 * correct / cards.length);
-      if (typeof saveQuizScore === 'function') saveQuizScore('EVL2', 8, correct, cards.length);
+      if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('EVL2', 8, correct, cards.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('EVL2', 8);
+    });
+  }
       const sc = document.getElementById('score');
       sc.style.display = 'block';
       sc.textContent = 'Score: ' + correct + ' / ' + cards.length + ' (' + pct + '%)' + (true && pct >= 70 ? ' - Pass' : '');

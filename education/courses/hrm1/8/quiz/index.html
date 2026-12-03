@@ -383,7 +383,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text-1);l
         fb.textContent = (ok ? 'Correct. ' : 'Not quite. ') + (QFB[i] || '');
       });
       const pct = Math.round(100 * correct / cards.length);
-      if (typeof saveQuizScore === 'function') saveQuizScore('HRM1', 8, correct, cards.length);
+      if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('HRM1', 8, correct, cards.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('HRM1', 9);
+    });
+  }
       const sc = document.getElementById('score');
       sc.style.display = 'block';
       sc.textContent = 'Score: ' + correct + ' / ' + cards.length + ' (' + pct + '%)' + (true && pct >= 70 ? ' - Pass' : '');
@@ -471,5 +475,5 @@ function tTheme(){const h=document.documentElement,t=document.getElementById('tt
   }).catch(function () { settled = true; clearTimeout(timer); showLk('error'); });
 })();
 </script>
-<a class="mobile-next" href="/education/courses/hrm1/8/1/2/">Next Lesson →</a></body>
+<a class="mobile-next" href="/education/courses/hrm1/9/1/1/">Next Lesson →</a></body>
 </html>

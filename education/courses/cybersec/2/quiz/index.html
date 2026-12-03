@@ -192,7 +192,11 @@ function gradeQuiz(e) {
   const res = document.getElementById('quizResult');
   res.style.display = 'block';
   res.innerHTML = '<p><strong>Score: ' + score + '%</strong> (' + correct + ' of ' + blocks.length + ' correct)</p>';
-  if (typeof saveQuizScore === 'function') saveQuizScore('CYBERSEC', 2, score);
+  if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('CYBERSEC', 2, correct, blocks.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('CYBERSEC', 6);
+    });
+  }
   return false;
 }
 </script>
@@ -283,5 +287,5 @@ function tTheme() {
 if(saved)root.setAttribute('data-theme',saved);else root.setAttribute('data-theme','light');
 window.toggleTheme=function(){const next=root.getAttribute('data-theme')==='dark'?'light':'dark';
 root.setAttribute('data-theme',next);localStorage.setItem('kmv-theme',next);};})();
-</script><a class="mobile-next" href="/education/courses/cybersec/2/1/2/">Next Lesson →</a></body>
+</script><a class="mobile-next" href="/education/courses/cybersec/3/1/1/">Next Lesson →</a></body>
 </html>

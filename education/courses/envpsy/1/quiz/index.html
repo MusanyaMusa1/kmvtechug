@@ -432,7 +432,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text-1);l
       const sc = document.getElementById('score');
       sc.style.display = 'block';
       sc.textContent = 'Score: ' + correct + ' / ' + cards.length + ' (' + pct + '%)' + (pct >= 70 ? ' - Pass' : ' - Below pass mark (70%)');
-      if (typeof saveQuizScore === 'function') saveQuizScore('ENVPSY', 1, correct, cards.length);
+      if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('ENVPSY', 1, correct, cards.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('ENVPSY', 9);
+    });
+  }
       sc.style.color = pct >= 70 ? 'var(--green)' : 'var(--red)';
     }
     function resetQuiz() {
@@ -552,5 +556,5 @@ if (sc.length && ol.length) {
   }).catch(function () { settled = true; clearTimeout(timer); showLk('error'); });
 })();
 </script>
-<a class="mobile-next" href="/education/courses/envpsy/1/1/2/">Next Lesson →</a></body>
+<a class="mobile-next" href="/education/courses/envpsy/2/1/1/">Next Lesson →</a></body>
 </html>

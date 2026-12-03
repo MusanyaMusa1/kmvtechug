@@ -273,7 +273,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text-1);l
         fb.textContent = (ok ? 'Correct. ' : 'Not quite. ') + (QFB[i] || '');
       });
       const pct = Math.round(100 * correct / cards.length);
-      if (typeof saveQuizScore === 'function') saveQuizScore('SOCPSY', 4, correct, cards.length);
+      if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('SOCPSY', 4, correct, cards.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('SOCPSY', 6);
+    });
+  }
       const sc = document.getElementById('score');
       sc.style.display = 'block';
       sc.textContent = 'Score: ' + correct + ' / ' + cards.length + ' (' + pct + '%)' + (true && pct >= 70 ? ' - Pass' : '');
@@ -393,5 +397,5 @@ if (sc.length && ol.length) {
   }).catch(function () { settled = true; clearTimeout(timer); showLk('error'); });
 })();
 </script>
-<a class="mobile-next" href="/education/courses/socpsy/4/1/2/">Next Lesson →</a></body>
+<a class="mobile-next" href="/education/courses/socpsy/5/1/1/">Next Lesson →</a></body>
 </html>

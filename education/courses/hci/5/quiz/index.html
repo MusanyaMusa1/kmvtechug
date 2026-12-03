@@ -177,7 +177,11 @@ b.querySelectorAll('.opt').forEach(o=>o.style.outline='');
 if(sel){if(sel.value===ans){correct++;sel.parentElement.style.outline='2px solid var(--green)';}
 else{sel.parentElement.style.outline='2px solid var(--red)';}}});
 const score=Math.round((correct/blocks.length)*100);const res=document.getElementById('quizResult');
-res.style.display='block';res.innerHTML='<p><strong>Score: '+score+'%</strong> ('+correct+' of '+blocks.length+' correct)</p>';if (typeof saveQuizScore === 'function') saveQuizScore('HCI', 5, score);return false;}
+res.style.display='block';res.innerHTML='<p><strong>Score: '+score+'%</strong> ('+correct+' of '+blocks.length+' correct)</p>';if (typeof saveQuizScore === 'function') {
+    Promise.resolve(saveQuizScore('HCI', 5, correct, blocks.length)).then(function () {
+      if (typeof checkAndIssueCertificate === 'function') checkAndIssueCertificate('HCI', 6);
+    });
+  }return false;}
 </script>
     <div class="nav-row"><a class="nbtn primary" href="/education/courses/hci/6/1/1/" onclick="show()">Next &#8594;</a></div>
   </div>
@@ -265,4 +269,4 @@ function tTheme() {
 if(saved)root.setAttribute('data-theme',saved);else root.setAttribute('data-theme','light');
 window.toggleTheme=function(){const next=root.getAttribute('data-theme')==='dark'?'light':'dark';
 root.setAttribute('data-theme',next);localStorage.setItem('kmv-theme',next);};})();
-</script><a class="mobile-next" href="/education/courses/hci/5/1/2/">Next Lesson →</a></body></html>
+</script><a class="mobile-next" href="/education/courses/hci/6/1/1/">Next Lesson →</a></body></html>
