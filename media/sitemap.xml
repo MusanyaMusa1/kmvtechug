@@ -16,6 +16,8 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/higher-education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uneb</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
@@ -106,7 +108,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/egypt</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
@@ -125,7 +126,6 @@
   <url><loc>https://kmvtechug.app/media/topic/thomas-tayebwa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/concert</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-oyo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fort-portal</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rwanda</loc></url>
@@ -215,6 +215,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/thugs-rob-pedestrians-in-broad-daylight-near-acacia-mall-as-videos-go-viral</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/admitted-then-left-to-cope-how-a-students-success-becomes-proof-the-system-works</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/chameleones-manager-recounts-final-hours-as-family-releases-burial-programme</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/government-drafting-alcohol-control-bill-to-protect-health-and-industry</loc></url>
