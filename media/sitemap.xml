@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/official-burial</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/state-house</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
@@ -24,14 +29,12 @@
   <url><loc>https://kmvtechug.app/media/topic/higher-education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uneb</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/burial-programme</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/chris-baryomunsi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/public-health</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kabaka</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
@@ -43,7 +46,6 @@
   <url><loc>https://kmvtechug.app/media/topic/west-bank</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/death</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
@@ -154,7 +156,6 @@
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arrest</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/official-burial</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
@@ -203,7 +204,6 @@
   <url><loc>https://kmvtechug.app/media/topic/alex-mukulu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/theatre</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/corruption</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/state-house</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/john-baptist-nambeshe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/yoweri-museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/susan-magara</loc></url>
@@ -215,6 +215,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/museveni-orders-official-burial-for-jose-chameleone-takes-on-education-of-his-ch</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/malawi-motorists-face-long-queues-as-fuel-shortages-persist</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/thugs-rob-pedestrians-in-broad-daylight-near-acacia-mall-as-videos-go-viral</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/admitted-then-left-to-cope-how-a-students-success-becomes-proof-the-system-works</loc></url>
