@@ -16,11 +16,14 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/migration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/senegal</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
@@ -88,8 +91,6 @@
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/east-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/balaam-barugahara</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/anti-corruption</loc></url>
@@ -152,7 +153,6 @@
   <url><loc>https://kmvtechug.app/media/topic/news-roundup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cryptocurrency</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/binance</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arrest</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
@@ -215,6 +215,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/tech-firms-call-for-enhanced-security-following-nsa-ai-warning</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/government-launches-shs100000-monthly-grant-for-caregivers-of-children-with-seve</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/record-migrant-arrivals-reported-in-canary-islands-amid-hazardous-atlantic-journ</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/norway-ousts-nobel-peace-prize-chair-jrgen-watne-frydnes</loc></url>
