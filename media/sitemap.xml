@@ -17,23 +17,26 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/governance</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/senegal</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/migration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/media</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/governance</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/migration</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/senegal</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
@@ -103,8 +106,6 @@
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/media</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peru</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
@@ -161,7 +162,6 @@
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/poland</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entebbe</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sam-mugumya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/igg</loc></url>
@@ -215,6 +215,10 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nigerian-lawmakers-seek-audit-of-chinese-businesses-over-employment-concerns</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/over-100-feared-dead-after-senegal-migrant-boat-runs-aground</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-expresses-concern-over-potential-bbc-licence-fee-extension-to-streaming-servi</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/ex-husband-and-in-laws-convicted-in-murder-of-hong-kong-influencer-abby-choi</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ethiopia-backs-proposal-for-prime-minister-abiy-ahmed-to-become-president</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nvidia-ceo-jensen-huang-questioned-in-us-senate-over-ai-chip-smuggling</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/tech-firms-call-for-enhanced-security-following-nsa-ai-warning</loc></url>
