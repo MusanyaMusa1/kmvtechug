@@ -16,6 +16,8 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/agriculture</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lugogo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/funeral</loc></url>
@@ -74,8 +76,6 @@
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/agriculture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/african-football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/judiciary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
@@ -218,6 +218,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/heavy-rainfall-alert-issued-for-western-uganda-over-next-10-days</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/thousands-gather-at-lugogo-as-chameleones-body-arrives-for-free-tribute-concert</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/growing-interest-among-young-africans-to-study-and-work-in-china-bbc-report-show</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/un-recognises-zellige-tile-art-as-algerian-heritage-despite-moroccan-opposition</loc></url>
