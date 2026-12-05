@@ -17,18 +17,21 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/markets</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ai</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
@@ -37,7 +40,6 @@
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
@@ -64,7 +66,6 @@
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/official-burial</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/state-house</loc></url>
@@ -86,7 +87,6 @@
   <url><loc>https://kmvtechug.app/media/topic/death</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/african-football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/judiciary</loc></url>
@@ -222,6 +222,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/south-africa-frustration-in-gauteng-as-anc-excludes-da-from-power</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-ambassador-to-un-mike-waltz-named-new-white-house-press-secretary</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nvidia-chief-used-non-committal-responses-over-250-times-in-deposition-transcrip</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kenya-part-ways-with-coach-benni-mccarthy-ahead-of-2027-afcon</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-economy-sees-surprise-job-loss-in-november-ahead-of-fed-decision</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/cuba-denounces-airspace-violation-following-havana-leaflet-drop</loc></url>
