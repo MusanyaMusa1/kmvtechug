@@ -16,6 +16,14 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/mining</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/us</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/strait-of-hormuz</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
@@ -24,7 +32,6 @@
   <url><loc>https://kmvtechug.app/media/topic/funeral</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
@@ -39,7 +46,6 @@
   <url><loc>https://kmvtechug.app/media/topic/markets</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ai</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
@@ -119,7 +125,6 @@
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peru</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/brazil</loc></url>
@@ -130,7 +135,6 @@
   <url><loc>https://kmvtechug.app/media/topic/us-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/volodymyr-zelensky</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/makerere-university</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/appointment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/pearl-sweet</loc></url>
@@ -178,8 +182,6 @@
   <url><loc>https://kmvtechug.app/media/topic/election-petition</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mulago-hospital</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ucc</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/us</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/un</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/amelia-earhart</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peter-ogwang</loc></url>
@@ -222,6 +224,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/five-killed-and-foreign-hostages-seized-in-pakistan-mine-attack</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-fighter-jet-downed-in-strait-of-hormuz-pilot-rescued</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-arrest-22-year-old-over-stoning-of-parliament-bus-in-bugiri</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/balaam-declares-december-4-jose-chameleone-day-plans-statue-and-road-naming</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/south-africa-frustration-in-gauteng-as-anc-excludes-da-from-power</loc></url>
