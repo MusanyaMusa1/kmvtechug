@@ -17,10 +17,14 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/markets</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ai</loc></url>
@@ -35,7 +39,6 @@
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/wildlife</loc></url>
@@ -83,7 +86,6 @@
   <url><loc>https://kmvtechug.app/media/topic/death</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/african-football</loc></url>
@@ -92,8 +94,6 @@
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bobi-wine</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tanzania</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/busoga</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cost-of-living</loc></url>
@@ -222,6 +222,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/kenya-part-ways-with-coach-benni-mccarthy-ahead-of-2027-afcon</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-economy-sees-surprise-job-loss-in-november-ahead-of-fed-decision</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/cuba-denounces-airspace-violation-following-havana-leaflet-drop</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/caf-moves-to-shift-focus-beyond-2025-afcon-final-controversy</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nvidia-shares-drop-as-ai-concerns-weigh-on-us-markets</loc></url>
