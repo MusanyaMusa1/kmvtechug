@@ -16,6 +16,8 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/electricity</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/uedcl</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tooro</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/omukama</loc></url>
@@ -164,8 +166,6 @@
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/texas</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/uedcl</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/electricity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aussom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/teso</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/news-roundup</loc></url>
@@ -227,6 +227,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/uedcl-seeks-14-electricity-tariff-increase-for-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/buganda-katikkiro-delivers-kabakas-message-to-new-tooro-king</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/10-killed-six-critically-injured-in-fatal-kassanda-head-on-crash</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/jose-chameleones-body-arrives-at-seguku-residence-ahead-of-national-tribute-at-k</loc></url>
