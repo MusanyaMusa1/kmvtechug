@@ -17,9 +17,12 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/us-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/white-house</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
@@ -91,7 +94,6 @@
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/west-bank</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/death</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
@@ -133,7 +135,6 @@
   <url><loc>https://kmvtechug.app/media/topic/egypt</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/us-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/volodymyr-zelensky</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/makerere-university</loc></url>
@@ -225,6 +226,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/hezbollah-announces-political-movement-amid-rising-tensions-in-lebanon</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/lawyers-request-25-year-maximum-sentence-for-luigi-mangione</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-military-prepares-for-first-firing-squad-execution-since-1945</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-military-executes-fort-hood-attacker-by-firing-squad</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/highway-tunnel-fire-in-china-leaves-26-dead-state-media-reports</loc></url>
