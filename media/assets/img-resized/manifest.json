@@ -2837,6 +2837,16 @@
   "sha1": "fe35124c6e59578882470d08dec9e747f285bd7a",
   "width": 236
  },
+ "police-military-block-nup-blood-donation-drive-across-multiple-locations": {
+  "files": [
+   "assets/img-resized/police-military-block-nup-blood-donation-drive-across-multiple-locations-480.webp",
+   "assets/img-resized/police-military-block-nup-blood-donation-drive-across-multiple-locations-800.webp",
+   "assets/img-resized/police-military-block-nup-blood-donation-drive-across-multiple-locations-1200.webp"
+  ],
+  "height": 1064,
+  "sha1": "9d139165ae5afed07a7edb6471461383b26dbbc3",
+  "width": 1600
+ },
  "police-security-lc1-women-council-elections": {
   "files": [
    "assets/img-resized/police-security-lc1-women-council-elections-480.webp"
