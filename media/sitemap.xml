@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/joel-ssenyonyi</loc></url>
@@ -32,11 +37,9 @@
   <url><loc>https://kmvtechug.app/media/topic/tooro</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/omukama</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/funeral</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
@@ -120,11 +123,9 @@
   <url><loc>https://kmvtechug.app/media/topic/tourism</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rugby</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/east-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/anti-corruption</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/interdiction</loc></url>
@@ -132,7 +133,6 @@
   <url><loc>https://kmvtechug.app/media/topic/accountability</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peru</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
@@ -228,6 +228,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/surfer-dies-following-shark-attack-in-eastern-australia</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/israel-targets-hamas-military-chief-in-overnight-gaza-strike-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-military-block-nup-blood-donation-drive-across-multiple-locations</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kenya-heightens-ebola-surveillance-at-border-after-alert-from-uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/museveni-spent-shs-25-billion-on-chameleones-medical-treatment-balaam</loc></url>
