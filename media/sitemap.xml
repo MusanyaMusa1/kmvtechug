@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/gadi-eisenkot</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
@@ -26,7 +31,6 @@
   <url><loc>https://kmvtechug.app/media/topic/tanzania</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/strait-of-hormuz</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
@@ -34,7 +38,6 @@
   <url><loc>https://kmvtechug.app/media/topic/united-kingdom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/italy</loc></url>
@@ -50,7 +53,6 @@
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/joel-ssenyonyi</loc></url>
@@ -233,6 +235,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/eisenkot-in-talks-to-broaden-coalition-against-israeli-pm-netanyahu-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-embassy-issues-holiday-season-crime-alert-for-uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nation-bids-final-farewell-as-chameleones-body-leaves-kampala-for-mityana</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/senegal-protesters-urge-eu-visa-reforms-following-migrant-boat-tragedy</loc></url>
