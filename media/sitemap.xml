@@ -17,6 +17,12 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/italy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
@@ -48,7 +54,6 @@
   <url><loc>https://kmvtechug.app/media/topic/funeral</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
@@ -76,7 +81,6 @@
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
@@ -106,7 +110,6 @@
   <url><loc>https://kmvtechug.app/media/topic/chris-baryomunsi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/public-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kabaka</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/west-bank</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/death</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
@@ -115,7 +118,6 @@
   <url><loc>https://kmvtechug.app/media/topic/african-football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/judiciary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tanzania</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/busoga</loc></url>
@@ -229,6 +231,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/marine-le-pen-joins-italian-pm-giorgia-meloni-at-right-wing-event</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/iran-approves-motorcycle-licences-for-women-under-specific-police-conditions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/new-yorkers-march-in-honor-of-immigrant-chef-killed-in-subway-attack</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-senate-leader-chuck-schumer-will-not-seek-re-election-in-2028-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/australia-remembers-one-year-after-bondi-beach-shooting</loc></url>
