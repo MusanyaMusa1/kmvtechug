@@ -1683,6 +1683,15 @@
   "sha1": "7afcdbdaefdcf16ad3420cf36afe086e5fdb7a90",
   "width": 588
  },
+ "jose-chameleone-laid-to-rest-in-mityana-as-nation-bids-final-farewell": {
+  "files": [
+   "assets/img-resized/jose-chameleone-laid-to-rest-in-mityana-as-nation-bids-final-farewell-480.webp",
+   "assets/img-resized/jose-chameleone-laid-to-rest-in-mityana-as-nation-bids-final-farewell-800.webp"
+  ],
+  "height": 726,
+  "sha1": "9ae65cb34a5d606581c05fa35974b55f66e26b35",
+  "width": 1080
+ },
  "jose-chameleone-nup-fans-concert-ban": {
   "files": [
    "assets/img-resized/jose-chameleone-nup-fans-concert-ban-480.webp"
@@ -2787,6 +2796,12 @@
   "height": 683,
   "sha1": "89b372012142b8026e1ceaaf098573187d654044",
   "width": 1024
+ },
+ "nvidia-shares-drop-following-delayed-financial-filing-over-executive-conduct": {
+  "files": [],
+  "height": 280,
+  "sha1": "41e7ec19fb3b776442d0f6726e5b16c6b9273fba",
+  "width": 390
  },
  "obama-and-clinton-lead-tributes-following-passing-of-investor-warren-buffett": {
   "files": [
