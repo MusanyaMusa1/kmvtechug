@@ -3298,6 +3298,14 @@
   "sha1": "746e41c7474f252f094db21a9f1f863dd4b4fbc2",
   "width": 1600
  },
+ "search-resumes-for-missing-malaysia-airlines-flight-mh370": {
+  "files": [
+   "assets/img-resized/search-resumes-for-missing-malaysia-airlines-flight-mh370-480.webp"
+  ],
+  "height": 415,
+  "sha1": "cb5328b7711b613d12915d8b899d875414e5c8fd",
+  "width": 739
+ },
  "selma-blair-clarifies-in-flight-incident-following-medical-emergency": {
   "files": [],
   "height": 225,
@@ -4263,13 +4271,10 @@
   "width": 299
  },
  "white-house-allocates-300m-in-settlement-funds-for-washington-dc-projects": {
-  "files": [
-   "assets/img-resized/white-house-allocates-300m-in-settlement-funds-for-washington-dc-projects-480.webp",
-   "assets/img-resized/white-house-allocates-300m-in-settlement-funds-for-washington-dc-projects-800.webp"
-  ],
-  "height": 640,
-  "sha1": "ef8c43cfd45a0145b72e6c59ac8976b00d61eb76",
-  "width": 960
+  "files": [],
+  "height": 168,
+  "sha1": "1f63966c959db21608023bcb34539b8e3df5c9c0",
+  "width": 299
  },
  "who-hands-over-shs18-billion-biosafety-level-3-laboratory-funded-by-african-deve": {
   "files": [],
