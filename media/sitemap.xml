@@ -17,7 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
@@ -54,16 +57,13 @@
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/italy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bank-of-uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/shilling</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
@@ -235,6 +235,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/new-stained-glass-windows-unveiled-at-notre-dame-cathedral</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/three-teenagers-charged-in-fatal-beating-of-chef-on-new-york-subway-platform</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/belgian-murderer-escapes-brussels-prison-after-swapping-clothes-with-daughter</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nvidia-shares-drop-following-delayed-financial-filing-over-executive-conduct</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nigeria-declared-free-of-ebola-following-42-day-monitoring-period</loc></url>
