@@ -16,6 +16,10 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/uedcl</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/mityana</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/electricity</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ebola</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
@@ -47,7 +51,6 @@
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/burial</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/mityana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/balaam-barugahara</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
@@ -58,7 +61,6 @@
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/white-house</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/markets</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
@@ -90,8 +92,6 @@
   <url><loc>https://kmvtechug.app/media/topic/joel-ssenyonyi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bobi-wine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/electricity</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/uedcl</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tooro</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/omukama</loc></url>
@@ -237,6 +237,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/uedcl-launches-shs-63-billion-power-upgrade-along-mutundwemityana-corridor</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uganda-confirms-sudan-ebolavirus-case-in-mubende-as-regional-response-intensifie</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/zimbabwe-repatriates-remains-of-12-ancestors-from-uk</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kenya-high-court-rules-25bn-us-health-agreement-unconstitutional</loc></url>
