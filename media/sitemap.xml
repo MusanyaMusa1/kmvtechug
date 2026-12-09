@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/uhrc</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cosase</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/first-oil</loc></url>
@@ -50,7 +55,6 @@
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
@@ -107,7 +111,6 @@
   <url><loc>https://kmvtechug.app/media/topic/mining</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lugogo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
@@ -207,7 +210,6 @@
   <url><loc>https://kmvtechug.app/media/topic/peter-ogwang</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fred-byamukama</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tooro-kingdom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/coronation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/karuziika-palace</loc></url>
@@ -242,6 +244,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/parliament-continues-scrutiny-of-uhrc-leadership-amid-ongoing-crisis</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uganda-sand-cranes-endure-difficult-campaign-at-beach-soccer-afcon</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/museveni-expected-to-commission-first-oil-at-hoima-on-15-december</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uedcl-launches-shs-63-billion-power-upgrade-along-mutundwemityana-corridor</loc></url>
