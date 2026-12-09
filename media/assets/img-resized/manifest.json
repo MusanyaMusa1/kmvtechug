@@ -1894,11 +1894,12 @@
  "kenya-high-court-rules-25bn-us-health-agreement-unconstitutional": {
   "files": [
    "assets/img-resized/kenya-high-court-rules-25bn-us-health-agreement-unconstitutional-480.webp",
-   "assets/img-resized/kenya-high-court-rules-25bn-us-health-agreement-unconstitutional-800.webp"
+   "assets/img-resized/kenya-high-court-rules-25bn-us-health-agreement-unconstitutional-800.webp",
+   "assets/img-resized/kenya-high-court-rules-25bn-us-health-agreement-unconstitutional-1200.webp"
   ],
-  "height": 763,
-  "sha1": "34fe2b5565d38f1e1a2587a600102c02f1bfe7cc",
-  "width": 1023
+  "height": 1186,
+  "sha1": "2fc150b09352ea991d62828e2ef667725643502c",
+  "width": 1600
  },
  "kenya-part-ways-with-coach-benni-mccarthy-ahead-of-2027-afcon": {
   "files": [
@@ -4469,5 +4470,15 @@
   "height": 1199,
   "sha1": "28d893a88c1377dc3c54c17a2579b828f808719f",
   "width": 1800
+ },
+ "zimbabwe-repatriates-remains-of-12-ancestors-from-uk": {
+  "files": [
+   "assets/img-resized/zimbabwe-repatriates-remains-of-12-ancestors-from-uk-480.webp",
+   "assets/img-resized/zimbabwe-repatriates-remains-of-12-ancestors-from-uk-800.webp",
+   "assets/img-resized/zimbabwe-repatriates-remains-of-12-ancestors-from-uk-1200.webp"
+  ],
+  "height": 960,
+  "sha1": "ab1d17cd6e54c519bfba2e187dd52ed45a1052a7",
+  "width": 1440
  }
 }
