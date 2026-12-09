@@ -16,6 +16,10 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/press-freedom</loc></url>
@@ -30,7 +34,6 @@
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
@@ -50,7 +53,6 @@
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cosase</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/first-oil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hoima</loc></url>
@@ -92,9 +94,7 @@
   <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/agriculture</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gadi-eisenkot</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/funeral</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/senegal</loc></url>
@@ -247,6 +247,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/israeli-opposition-expands-coalition-ahead-of-key-vote-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/two-nigerian-journalists-face-trial-following-corruption-exposure-bbc-africa-rep</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/springboks-assistant-coach-mzwandile-stick-banned-alongside-rassie-erasmus</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kyambogo-university-opens-22nd-graduation-as-2823-students-celebrate-on-day-one</loc></url>
