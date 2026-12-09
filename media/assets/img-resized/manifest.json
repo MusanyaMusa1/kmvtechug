@@ -643,9 +643,9 @@
    "assets/img-resized/cannes-mayor-david-lisnard-enters-french-presidential-race-bbc-reports-480.webp",
    "assets/img-resized/cannes-mayor-david-lisnard-enters-french-presidential-race-bbc-reports-800.webp"
   ],
-  "height": 726,
-  "sha1": "4cd47c544b7e88251109c645a4f8294e6cd10a5c",
-  "width": 1024
+  "height": 630,
+  "sha1": "c4b071ab7fe85305b7ba0a22dc58ac586e338809",
+  "width": 1200
  },
  "cape-town-test-set-for-decisive-final-day-as-south-africa-bats-through-day-four": {
   "files": [
@@ -787,6 +787,14 @@
   "height": 533,
   "sha1": "9cf0101256587767f948455814c40de313f3bdc5",
   "width": 750
+ },
+ "comic-book-author-frank-miller-dies-aged-69": {
+  "files": [
+   "assets/img-resized/comic-book-author-frank-miller-dies-aged-69-480.webp"
+  ],
+  "height": 485,
+  "sha1": "c7d415699b73150fcfe0a83c03b1ffaea38bbdc2",
+  "width": 862
  },
  "committee-pauses-review-of-auditor-generals-report-as-two-officials-claim-ceo-po": {
   "files": [
@@ -1057,6 +1065,14 @@
   "height": 415,
   "sha1": "68d718d380fae53edb22f61928fd7dcb156342a1",
   "width": 739
+ },
+ "ethiopian-athlete-frehiwot-gesese-found-killed-at-home": {
+  "files": [
+   "assets/img-resized/ethiopian-athlete-frehiwot-gesese-found-killed-at-home-480.webp"
+  ],
+  "height": 335,
+  "sha1": "c9d4ba4bf1e84427a93fc07d5f97ab2f9244b553",
+  "width": 594
  },
  "ethiopian-prime-minister-puts-cabinet-ministers-through-military-training": {
   "files": [
@@ -3685,6 +3701,14 @@
   "height": 576,
   "sha1": "76105187a6600b36a87716831927fa090ee58eaf",
   "width": 1024
+ },
+ "three-teenagers-charged-in-fatal-beating-of-chef-on-new-york-subway-platform": {
+  "files": [
+   "assets/img-resized/three-teenagers-charged-in-fatal-beating-of-chef-on-new-york-subway-platform-480.webp"
+  ],
+  "height": 573,
+  "sha1": "451d4e37e15b35d7efee3ea602c45bc2630bf588",
+  "width": 860
  },
  "thugs-rob-pedestrians-in-broad-daylight-near-acacia-mall-as-videos-go-viral": {
   "files": [],
