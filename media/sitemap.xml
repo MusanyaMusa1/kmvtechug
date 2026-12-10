@@ -17,10 +17,17 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/interest-rates</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
@@ -45,7 +52,6 @@
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/public-health</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
@@ -53,9 +59,7 @@
   <url><loc>https://kmvtechug.app/media/topic/saudi-arabia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/yemen</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/riyadh</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uhrc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cosase</loc></url>
@@ -110,7 +114,6 @@
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bank-of-uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/shilling</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
@@ -131,7 +134,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ai</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/wildlife</loc></url>
@@ -198,7 +200,6 @@
   <url><loc>https://kmvtechug.app/media/topic/cryptocurrency</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/binance</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arrest</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/poland</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entebbe</loc></url>
@@ -248,6 +249,10 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/courtney-walsh-appointed-zimbabwe-mens-cricket-head-coach</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/aston-villas-ibrahim-mbaye-prepares-to-face-former-club-paris-st-germain</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-federal-reserve-hikes-rates-and-signals-further-rises-in-2027</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/rubio-labelled-zelensky-ungrateful-over-trump-comments-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/somali-referee-omar-artan-selected-for-conference-league-fixture</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/south-sudans-blind-football-team-eyes-2028-paralympic-debut</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/anthropic-moves-to-prevent-claude-ai-from-exploiting-security-systems</loc></url>
