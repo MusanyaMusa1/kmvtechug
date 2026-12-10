@@ -17,20 +17,27 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/east-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/media</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fashion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
@@ -48,7 +55,6 @@
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/press-freedom</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/media</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rugby</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/higher-education</loc></url>
@@ -60,10 +66,8 @@
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/public-health</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/saudi-arabia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/yemen</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/riyadh</loc></url>
@@ -87,11 +91,8 @@
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
@@ -164,7 +165,6 @@
   <url><loc>https://kmvtechug.app/media/topic/tourism</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/east-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/anti-corruption</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/interdiction</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/local-government</loc></url>
@@ -250,6 +250,10 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nairobi-risks-running-out-of-water-by-april-2027-amid-new-rationing-measures-bbc</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/teacher-killed-25-students-abducted-in-nigeria-school-attack</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/danish-comedian-expresses-distress-over-truman-show-tv-hoax-bbc-reports</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-confirms-fbi-director-kash-patel-made-unannounced-russia-visit</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/goma-designers-showcase-local-fashion-amid-regional-conflict</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nigeria-demands-justice-after-citizen-shot-dead-in-south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/questions-mount-over-link-between-climate-change-and-stronger-el-nio-events</loc></url>
