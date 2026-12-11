@@ -17,12 +17,21 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/hong-kong</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/energy-crisis</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
@@ -41,10 +50,8 @@
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/media</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
@@ -55,8 +62,6 @@
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/interest-rates</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/new-york</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
@@ -68,8 +73,6 @@
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/public-health</loc></url>
@@ -252,6 +255,10 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/south-african-teen-bypasses-security-to-board-flight-to-hong-kong</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/angolas-ruling-party-selects-interior-minister-to-succeed-president-loureno</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/cuba-energy-crisis-and-us-policy-straining-mental-health-reports-bbc</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/albanese-reassures-australians-on-cyber-security-ahead-of-g20-summit</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nigeria-appeals-for-us-assistance-amid-rising-violence-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/australian-artists-resist-ai-firms-push-for-copyright-law-changes</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/gadi-eisenkot-takes-office-as-israels-new-prime-minister</loc></url>

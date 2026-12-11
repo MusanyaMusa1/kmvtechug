@@ -928,6 +928,15 @@
   "sha1": "fb2acdd39a19d7bbec718ec09f40a0bba74922d0",
   "width": 1024
  },
+ "cuba-energy-crisis-and-us-policy-straining-mental-health-reports-bbc": {
+  "files": [
+   "assets/img-resized/cuba-energy-crisis-and-us-policy-straining-mental-health-reports-bbc-480.webp",
+   "assets/img-resized/cuba-energy-crisis-and-us-policy-straining-mental-health-reports-bbc-800.webp"
+  ],
+  "height": 461,
+  "sha1": "fb2acdd39a19d7bbec718ec09f40a0bba74922d0",
+  "width": 1024
+ },
  "cuban-migrants-stranded-in-central-african-republic-following-us-deportation": {
   "files": [
    "assets/img-resized/cuban-migrants-stranded-in-central-african-republic-following-us-deportation-480.webp",
@@ -1457,6 +1466,12 @@
   "height": 576,
   "sha1": "a06035a83f1819e75972a81cec4d0e6a0f17f992",
   "width": 1024
+ },
+ "gadi-eisenkot-takes-office-as-israels-new-prime-minister": {
+  "files": [],
+  "height": 365,
+  "sha1": "cf47582bbf592472c8d2e94fbe4cb28d0d961b40",
+  "width": 547
  },
  "general-court-martial-remands-maj-gen-james-birungi-after-surety-fails-to-appear": {
   "files": [
@@ -3710,6 +3725,15 @@
   "height": 415,
   "sha1": "6c8c6b2686f2d73c05ed1ecc9df926903cd34074",
   "width": 739
+ },
+ "south-african-teen-bypasses-security-to-board-flight-to-hong-kong": {
+  "files": [
+   "assets/img-resized/south-african-teen-bypasses-security-to-board-flight-to-hong-kong-480.webp",
+   "assets/img-resized/south-african-teen-bypasses-security-to-board-flight-to-hong-kong-800.webp"
+  ],
+  "height": 683,
+  "sha1": "474ee566efcbe42df867ddecfb2dad4a491782c1",
+  "width": 1024
  },
  "south-koreas-top-tax-exam-scorer-admits-to-cheating-with-ai": {
   "files": [
