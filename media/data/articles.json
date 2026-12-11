@@ -1,5 +1,48 @@
 [
   {
+    "slug": "human-judgment-must-lead-as-ai-agents-enter-finance-systems-acca-report-warns",
+    "title": "Human Judgment Must Lead as AI Agents Enter Finance Systems, ACCA Report Warns",
+    "category": "business",
+    "language": "en",
+    "author": "King Musah Media News Desk",
+    "date": "2026-12-11",
+    "breaking": false,
+    "featured": false,
+    "excerpt": "A new ACCA report on agentic AI in finance warns that human judgment, clear limits and named accountability are essential as AI agents begin taking actions inside financial systems. The findings come as INTERPOL reports that AI is enabling 55 per cent of cybercrimes across Africa, with related financial losses more than doubling.",
+    "image_alt": "Financial technology visual showing digital data networks, secure systems and AI interface elements",
+    "content": [
+      "Artificial intelligence is enabling 55 per cent of reported cybercrimes across Africa, according to INTERPOL’s 2026 African Cyberthreat Assessment Report. The report also highlights a sharp increase in cybercrime-related financial losses, which more than doubled from US$192 million in 2024 to US$484 million in 2025. INTERPOL identifies AI-facilitated scams, credential harvesting and automated social engineering among the factors contributing to the growing threat.",
+      "Against this backdrop, a new global report from the Association of Chartered Certified Accountants (ACCA) examines the rapid move of AI agents from answering questions to taking actions inside finance systems. Titled The Agentic Shift, the report finds that the gains from agentic AI are real but concentrated in tasks that are easy to check and reverse. Reliability and control are now the main constraints on wider adoption.",
+      "The research draws on interviews and roundtables with finance leaders, auditors, fraud examiners, technologists, software vendors and educators in the UK, Europe, the United States and China. It is not a study of AI agents across African financial institutions.",
+      "“<em>An agent can act, but it cannot answer for what it does. People can,</em>” said <strong>Alistair Brisbourne</strong>, Senior Subject Manager – Technology at ACCA and author of the report. “The organisations getting this right treat agents like any other actor in the control environment, with a clear identity, clear limits and a named person who stands behind the outcome. Human judgement makes it safe to use.”",
+      "In accounting and finance, “<em>mostly correct”</em> is still wrong. Organisations making progress deliberately choose work that is frequent, inexpensive to check and easy to reverse — investigating and explaining account movements, assessing exceptions, retrieving precedent, or using agents already built into accounting platforms. They also invest in the foundations users do not see: business context, evaluation and security.",
+      "As agents act more independently, failures most often stem from unclear authority or a lack of identity. An agent can do exactly what it was asked and still create a serious control failure.",
+      "While ACCA’s report draws on international research, separate findings from its Global Talent Trends 2026 survey provide insight into AI adoption among African finance professionals. The survey of 1,635 accountancy and finance professionals across Africa found that 50 per cent now use AI regularly in their current role. The same proportion — 50 per cent — are concerned about its impact on their jobs, up from 41 per cent a year earlier. Only 33 per cent say their employer provides opportunities to learn AI skills, compared with 43 per cent globally, although 87 per cent remain confident they can acquire them.",
+      "African banks are also accelerating investment. A 2026 Backbase and African Banker survey of 277 senior banking executives in 37 countries showed that 83.2 per cent expect to increase AI spending. Yet only 67.1 per cent measure the return on that investment, and 50.2 per cent cite integrating legacy systems as the biggest barrier.",
+      "In comments provided alongside the report,<strong> Evelyn Isioye</strong>, ACCA’s Regional Lead for Policy and Insights – Africa, said the value of AI agents would depend on how organisations deploy the technology. “<em>AI agents have the potential to change how finance teams work, moving beyond routine tasks to support faster insights and better decisions. But the real value will come from how organisations deploy them. Finance professionals will increasingly be responsible for setting the direction, applying judgement and ensuring that technology delivers meaningful business outcomes. The future of finance is not about replacing human expertise but enabling it to create greater value.</em>”",
+      "The report argues that agentic AI does not require a new control philosophy. Authorisation, segregation of duties, evidence and review must apply to agents as deliberately as they do to people. Each agent needs its own identity, clear limits and a named owner.",
+      "Agentic AI also relocates rather than removes human work. Effort shifts to the ends of a task — setting objectives and limits at the start, handling exceptions and owning the final judgement. Review therefore becomes one of the most important controls a finance team possesses.",
+      "ACCA sets out six recommendations for finance and accountancy leaders, beginning with designing controls before agents are deployed and ending with the principle that people must remain firmly in the lead. The full report is available on the ACCA website."
+    ],
+    "tags": [
+      "ACCA",
+      "agentic AI",
+      "artificial intelligence",
+      "cybercrime",
+      "INTERPOL",
+      "African finance",
+      "banking",
+      "AI agents",
+      "control environment",
+      "Evelyn Isioye",
+      "Alistair Brisbourne"
+    ],
+    "video_url": null,
+    "image_credit": "Tima Miroshnichenko",
+    "image_credit_url": "https://www.pexels.com/photo/close-up-view-of-system-hacking-5380642/",
+    "image_license": "PIXELS"
+  },
+  {
     "slug": "uk-suspends-visas-for-eritrean-nationals-over-deportation-dispute",
     "title": "UK Suspends Visas for Eritrean Nationals Over Deportation Dispute",
     "category": "international",
