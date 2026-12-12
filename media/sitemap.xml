@@ -17,13 +17,17 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/eritrea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-kingdom</loc></url>
@@ -53,14 +57,12 @@
   <url><loc>https://kmvtechug.app/media/topic/social-media</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hong-kong</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy-crisis</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
@@ -77,7 +79,6 @@
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/interest-rates</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/new-york</loc></url>
@@ -182,7 +183,6 @@
   <url><loc>https://kmvtechug.app/media/topic/accountability</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peru</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/brazil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/egypt</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/volodymyr-zelensky</loc></url>
@@ -260,6 +260,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/england-cricket-team-urged-to-maintain-vigilance-following-security-incident-in-</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/canada-developing-first-dedicated-foreign-intelligence-service</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/internet-famous-macaque-punch-dies-aged-one-at-japanese-zoo</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ghana-and-south-africa-discover-womens-world-cup-play-off-opponents</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-senate-passes-spending-legislation-to-avert-government-shutdown</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/one-dead-following-targeted-attack-on-milwaukee-mosque</loc></url>
