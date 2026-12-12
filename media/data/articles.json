@@ -1,5 +1,32 @@
 [
   {
+    "slug": "security-flaws-in-six-countries-immigration-systems-expose-millions-of-passports",
+    "title": "Security Flaws in Six Countries' Immigration Systems Expose Millions of Passports, BBC Reports",
+    "category": "international",
+    "language": "en",
+    "author": "King Musah Media News Desk",
+    "date": "2026-12-12",
+    "breaking": false,
+    "featured": false,
+    "excerpt": "A security researcher has exposed vulnerabilities in six national immigration databases, accessing millions of passport and visa details, according to BBC News.",
+    "image_alt": "A close-up view of an open passport showing immigration stamps.",
+    "content": [
+      "According to reporting by BBC News, a security researcher has uncovered major vulnerabilities in the immigration systems of six countries. The security flaws reportedly allowed access to millions of passport and visa records, including details belonging to high-profile figures such as Prince Harry, Meghan Markle, and former prime ministers.",
+      "The researcher demonstrated how weaknesses within the digital border infrastructure enabled access to sensitive personal data stored across the affected national databases. The revelation has raised significant concerns regarding global travel data security and the protection of sensitive identity information.",
+      "Efforts are underway to examine the affected systems and address the security gaps. The incident underscores the growing cybersecurity risks facing digital visa processing and national border control systems worldwide.",
+      "Readers can find the full original report detailing the breach on BBC News.",
+      "<em>Source: <a href=\"https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;amp;at_campaign=rss\" target=\"_blank\" rel=\"noopener\">BBC News</a></em>"
+    ],
+    "tags": [
+      "International",
+      "Cybersecurity",
+      "Data Breach",
+      "Immigration",
+      "International News"
+    ],
+    "video_url": null
+  },
+  {
     "slug": "ukraine-and-russia-signal-support-for-holiday-ceasefire-proposals",
     "title": "Ukraine and Russia Signal Support for Holiday Ceasefire Proposals",
     "category": "international",
