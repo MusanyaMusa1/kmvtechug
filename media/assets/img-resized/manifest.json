@@ -2589,11 +2589,12 @@
  "morocco-drawn-against-england-denmark-and-colombia-for-2027-womens-world-cup": {
   "files": [
    "assets/img-resized/morocco-drawn-against-england-denmark-and-colombia-for-2027-womens-world-cup-480.webp",
-   "assets/img-resized/morocco-drawn-against-england-denmark-and-colombia-for-2027-womens-world-cup-800.webp"
+   "assets/img-resized/morocco-drawn-against-england-denmark-and-colombia-for-2027-womens-world-cup-800.webp",
+   "assets/img-resized/morocco-drawn-against-england-denmark-and-colombia-for-2027-womens-world-cup-1200.webp"
   ],
-  "height": 362,
-  "sha1": "ec5b2e3e25dd6914741a7a6ff89ff202bdaabdaa",
-  "width": 1024
+  "height": 1024,
+  "sha1": "a12019c4d345592b2e2b87abc583accb8cc14c7c",
+  "width": 1536
  },
  "moses-ali-burial-programme-released": {
   "files": [
