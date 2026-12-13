@@ -488,12 +488,11 @@
  },
  "belgian-prime-minister-resigns-following-budget-deadlock": {
   "files": [
-   "assets/img-resized/belgian-prime-minister-resigns-following-budget-deadlock-480.webp",
-   "assets/img-resized/belgian-prime-minister-resigns-following-budget-deadlock-800.webp"
+   "assets/img-resized/belgian-prime-minister-resigns-following-budget-deadlock-480.webp"
   ],
-  "height": 711,
-  "sha1": "902f81aa8df49cb2a1f33e4f01aa2a8fbc7b6720",
-  "width": 1024
+  "height": 452,
+  "sha1": "47fc257a2e9fa941f7a2f226893d48c06cfad5e7",
+  "width": 678
  },
  "besigye-treason-saga-two-years": {
   "files": [],
@@ -876,6 +875,14 @@
   "height": 719,
   "sha1": "8ef13813b2b77113ecd153800a38da9791e48cd4",
   "width": 1080
+ },
+ "concern-grows-over-reported-nigerian-passport-data-breach": {
+  "files": [
+   "assets/img-resized/concern-grows-over-reported-nigerian-passport-data-breach-480.webp"
+  ],
+  "height": 452,
+  "sha1": "7586c7446e44ad97542a9f16af5210315ab968f3",
+  "width": 678
  },
  "congolese-judoka-arno-yafunga-botay-set-to-compete-at-dakar-2026-youth-olympics": {
   "files": [
