@@ -1607,6 +1607,15 @@
   "sha1": "d51d56af84a7401f9e3880660b22e2c93e1c9b30",
   "width": 1024
  },
+ "gotye-sues-rapper-doechii-over-alleged-unlicensed-sample": {
+  "files": [
+   "assets/img-resized/gotye-sues-rapper-doechii-over-alleged-unlicensed-sample-480.webp",
+   "assets/img-resized/gotye-sues-rapper-doechii-over-alleged-unlicensed-sample-800.webp"
+  ],
+  "height": 643,
+  "sha1": "21dc2c01ba64efd177c45a673f2c8c411fb013fe",
+  "width": 960
+ },
  "government-drafting-alcohol-control-bill-to-protect-health-and-industry": {
   "files": [],
   "height": 183,
@@ -3694,6 +3703,15 @@
   "height": 452,
   "sha1": "b3a10b711e8ec62a5f3eb34f98820e68c27e297c",
   "width": 678
+ },
+ "ryanair-and-jet2-affected-by-data-breach-involving-575000-passengers": {
+  "files": [
+   "assets/img-resized/ryanair-and-jet2-affected-by-data-breach-involving-575000-passengers-480.webp",
+   "assets/img-resized/ryanair-and-jet2-affected-by-data-breach-involving-575000-passengers-800.webp"
+  ],
+  "height": 641,
+  "sha1": "47273ff7d81d2f2a9535c0dbea93a7b82b27693f",
+  "width": 960
  },
  "satellite-data-shows-african-cities-sinking-faster-than-expected-bbc-reports": {
   "files": [
