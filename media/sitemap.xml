@@ -17,6 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
@@ -45,7 +49,6 @@
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/eritrea</loc></url>
@@ -61,14 +64,12 @@
   <url><loc>https://kmvtechug.app/media/topic/libya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bobi-wine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/social-media</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
@@ -162,7 +163,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ai</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/wildlife</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nicol-s-maduro</loc></url>
@@ -265,6 +265,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/chinese-graduates-face-job-search-struggles-amid-economic-slowdown</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/family-of-slain-chef-liang-jie-cai-calls-for-unity-as-us-rallies-demand-justice</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/belgian-prime-minister-resigns-following-budget-deadlock</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/serbia-declares-three-days-of-mourning-after-deadly-explosives-factory-blast</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/former-catalan-leader-carles-puigdemont-renews-independence-call-after-returning</loc></url>
