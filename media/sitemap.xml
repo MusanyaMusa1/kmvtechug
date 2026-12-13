@@ -16,6 +16,10 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sheikh-kiti</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/abduction</loc></url>
@@ -28,11 +32,9 @@
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/immigration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
@@ -45,9 +47,7 @@
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/budget</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/janet-museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
@@ -269,6 +269,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/smoke-rises-following-deadly-explosion-in-serbia-as-cause-remains-unclear</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/church-state-and-buganda-royalty-gather-at-lubaga-for-cardinal-wamalas-100th-bir</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-confirm-sheikh-kiti-held-at-nateete-police-station</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/gen-muhoozi-backs-annulment-of-anti-homosexuality-act</loc></url>
