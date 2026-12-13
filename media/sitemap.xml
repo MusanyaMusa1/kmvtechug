@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sheikh-kiti</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
@@ -36,12 +41,10 @@
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/budget</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/janet-museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
@@ -51,7 +54,6 @@
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
@@ -101,7 +103,6 @@
   <url><loc>https://kmvtechug.app/media/topic/new-york</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/press-freedom</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/rugby</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/higher-education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
@@ -181,7 +182,6 @@
   <url><loc>https://kmvtechug.app/media/topic/judiciary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/busoga</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cost-of-living</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tourism</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/anti-corruption</loc></url>
@@ -267,6 +267,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/gen-muhoozi-backs-annulment-of-anti-homosexuality-act</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uls-demands-production-or-release-of-sheikh-kiti</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-arrest-106-drivers-in-kampala-drink-driving-crackdown</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-third-country-deportation-sends-cuban-migrant-to-central-african-republic</loc></url>
