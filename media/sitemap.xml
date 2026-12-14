@@ -17,6 +17,8 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
@@ -62,7 +64,6 @@
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/eritrea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-kingdom</loc></url>
@@ -85,7 +86,6 @@
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hong-kong</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy-crisis</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
@@ -269,6 +269,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/republicans-secure-final-two-house-seats-in-louisiana-runoffs</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/authorities-investigate-deadly-serbia-factory-explosions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/smoke-rises-following-deadly-explosion-in-serbia-as-cause-remains-unclear</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/church-state-and-buganda-royalty-gather-at-lubaga-for-cardinal-wamalas-100th-bir</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-confirm-sheikh-kiti-held-at-nateete-police-station</loc></url>
