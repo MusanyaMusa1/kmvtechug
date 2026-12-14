@@ -16,11 +16,15 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sheikh-kiti</loc></url>
@@ -38,7 +42,6 @@
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/data-breach</loc></url>
@@ -51,8 +54,6 @@
   <url><loc>https://kmvtechug.app/media/topic/budget</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/janet-museveni</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/morocco</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
@@ -87,7 +88,6 @@
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hong-kong</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy-crisis</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gadi-eisenkot</loc></url>
@@ -269,6 +269,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/malawis-temwa-chawinga-voted-bbc-womens-footballer-of-the-year-2026</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/australia-reflects-on-unity-and-safety-one-year-after-bondi-shooting</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/death-toll-rises-to-14-following-serbia-explosion</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/republicans-secure-final-two-house-seats-in-louisiana-runoffs</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/authorities-investigate-deadly-serbia-factory-explosions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/smoke-rises-following-deadly-explosion-in-serbia-as-cause-remains-unclear</loc></url>
