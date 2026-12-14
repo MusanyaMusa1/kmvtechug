@@ -17,12 +17,18 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/earthquake</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
@@ -48,15 +54,12 @@
   <url><loc>https://kmvtechug.app/media/topic/human-rights</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/immigration</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/data-breach</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
@@ -70,7 +73,6 @@
   <url><loc>https://kmvtechug.app/media/topic/cricket</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/eritrea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-kingdom</loc></url>
@@ -212,7 +214,6 @@
   <url><loc>https://kmvtechug.app/media/topic/mexico</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/starlink</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/succession</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/texas</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aussom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/teso</loc></url>
@@ -269,6 +270,9 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nigeria-ranked-worlds-second-deadliest-conflict-zone-bbc-africa-reports</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/trump-to-host-new-israeli-prime-minister-in-florida-next-week</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/at-least-61-dead-in-gansu-earthquake-as-rescuers-face-freezing-conditions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/concerns-grow-over-zambias-democratic-direction-under-president-hichilema</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/israeli-foreign-minister-calls-gaza-suffering-a-human-tragedy-in-major-speech</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uk-leader-to-demand-ukraine-ceasefire-from-putin-at-g20-summit</loc></url>
