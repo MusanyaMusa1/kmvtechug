@@ -17,8 +17,11 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
@@ -28,10 +31,8 @@
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
@@ -79,7 +80,6 @@
   <url><loc>https://kmvtechug.app/media/topic/algeria</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/eritrea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-kingdom</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/libya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
@@ -271,6 +271,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/trump-comments-on-ukraine-war-following-putins-g20-address</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/russia-confirms-holiday-ceasefires-in-ukraine-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/outgoing-un-chief-guterres-warns-of-deepening-global-divisions-in-farewell</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/morocco-appoints-first-ambassador-to-israel</loc></url>
