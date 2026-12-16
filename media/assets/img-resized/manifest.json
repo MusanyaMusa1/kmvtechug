@@ -1398,6 +1398,14 @@
   "sha1": "4525693ef77849f48510b8e89c08011d479336fc",
   "width": 800
  },
+ "former-army-commander-mugisha-muntu-arrested-in-uganda": {
+  "files": [
+   "assets/img-resized/former-army-commander-mugisha-muntu-arrested-in-uganda-480.webp"
+  ],
+  "height": 371,
+  "sha1": "468907a4d4f11cb166fc937e2b2204e726b11fee",
+  "width": 661
+ },
  "former-busiro-south-mp-charles-matovu-dies-at-41-amid-election-petition": {
   "files": [
    "assets/img-resized/former-busiro-south-mp-charles-matovu-dies-at-41-amid-election-petition-480.webp"
@@ -3286,13 +3294,10 @@
   "width": 596
  },
  "oklahoma-town-left-without-police-force-following-stun-gun-incident-bbc-reports": {
-  "files": [
-   "assets/img-resized/oklahoma-town-left-without-police-force-following-stun-gun-incident-bbc-reports-480.webp",
-   "assets/img-resized/oklahoma-town-left-without-police-force-following-stun-gun-incident-bbc-reports-800.webp"
-  ],
-  "height": 519,
-  "sha1": "710d60bb099493b2927dfc730dd0e7bc675cf6f6",
-  "width": 960
+  "files": [],
+  "height": 270,
+  "sha1": "a08fc2221ef7cd1719d3fe21c7faf866aa4b4bbd",
+  "width": 480
  },
  "organisation-led-by-gen-muhoozi-calls-for-suspension-of-funding-and-dealings-wit": {
   "files": [],
