@@ -16,6 +16,9 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
@@ -84,7 +87,6 @@
   <url><loc>https://kmvtechug.app/media/topic/data-breach</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/budget</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
@@ -131,7 +133,6 @@
   <url><loc>https://kmvtechug.app/media/topic/yemen</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/riyadh</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uhrc</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cosase</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/first-oil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hoima</loc></url>
@@ -199,7 +200,6 @@
   <url><loc>https://kmvtechug.app/media/topic/interdiction</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/local-government</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/accountability</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peru</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/brazil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/egypt</loc></url>
@@ -275,6 +275,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/musasizi-tables-shs7922-trillion-budget-as-government-pushes-for-less-borrowing</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/national-rally-criticised-over-plan-to-attend-tribute-for-auschwitz-survivor</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-supreme-court-to-review-83m-defamation-judgment-against-donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ex-goldman-sachs-banker-sentenced-to-10-years-in-us-over-ghana-bribery-scheme</loc></url>
