@@ -16,14 +16,18 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/corruption</loc></url>
@@ -33,12 +37,10 @@
   <url><loc>https://kmvtechug.app/media/topic/un</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arts</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
@@ -101,7 +103,6 @@
   <url><loc>https://kmvtechug.app/media/topic/afcon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/libya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
@@ -147,7 +148,6 @@
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
@@ -275,6 +275,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nvidia-chief-executive-jensen-huang-faces-heightened-scrutiny-over-disclosures-t</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/trump-vetoes-bill-mandating-release-of-epstein-documents</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/musasizi-tables-shs7922-trillion-budget-as-government-pushes-for-less-borrowing</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/national-rally-criticised-over-plan-to-attend-tribute-for-auschwitz-survivor</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-supreme-court-to-review-83m-defamation-judgment-against-donald-trump</loc></url>
