@@ -1989,12 +1989,11 @@
  },
  "israel-facing-criticism-over-plans-for-3000-new-settler-homes": {
   "files": [
-   "assets/img-resized/israel-facing-criticism-over-plans-for-3000-new-settler-homes-480.webp",
-   "assets/img-resized/israel-facing-criticism-over-plans-for-3000-new-settler-homes-800.webp"
+   "assets/img-resized/israel-facing-criticism-over-plans-for-3000-new-settler-homes-480.webp"
   ],
-  "height": 681,
-  "sha1": "eb6e7f26946c79b9cade2c44e731b23d63fd0ffd",
-  "width": 1024
+  "height": 414,
+  "sha1": "764e0467110f84af6f4424fed1e3ad519f1a62a3",
+  "width": 738
  },
  "israel-targets-hamas-military-chief-in-overnight-gaza-strike-bbc-reports": {
   "files": [],
@@ -2535,6 +2534,16 @@
   "height": 480,
   "sha1": "1f99c5cdaa346c05d82fea85016eebe15ef569e1",
   "width": 638
+ },
+ "lutnick-rejects-blame-over-nvidia-chip-smuggling-allegations-in-hearing": {
+  "files": [
+   "assets/img-resized/lutnick-rejects-blame-over-nvidia-chip-smuggling-allegations-in-hearing-480.webp",
+   "assets/img-resized/lutnick-rejects-blame-over-nvidia-chip-smuggling-allegations-in-hearing-800.webp",
+   "assets/img-resized/lutnick-rejects-blame-over-nvidia-chip-smuggling-allegations-in-hearing-1200.webp"
+  ],
+  "height": 1000,
+  "sha1": "f04359b5aafd9e219fb04f0ba31680077f84858f",
+  "width": 1600
  },
  "maaif-warns-traders-over-pesticide-residues-in-tomatoes-and-fresh-produce": {
   "files": [
