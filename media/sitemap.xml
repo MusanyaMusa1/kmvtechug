@@ -17,6 +17,8 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gaza</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/egypt</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
@@ -86,13 +88,11 @@
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/explosion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/earthquake</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/australia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sheikh-kiti</loc></url>
@@ -284,6 +284,7 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/inquiry-finds-counter-terror-resources-could-not-have-prevented-bondi-attack</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/cairo-and-board-of-peace-sign-deal-to-train-new-gaza-civilian-police-force</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/lawyers-vote-today-as-ssemakadde-fights-to-stay-in-uls-race</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/parliament-demands-muntus-whereabouts-as-nabbanja-seeks-musevenis-guidance</loc></url>
