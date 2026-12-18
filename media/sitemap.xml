@@ -17,8 +17,13 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/global-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/us-congress</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
@@ -33,14 +38,12 @@
   <url><loc>https://kmvtechug.app/media/topic/murder</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fred-byamukama</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mugisha-muntu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/opposition</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
@@ -69,7 +72,6 @@
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/morocco</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nigeria</loc></url>
@@ -279,6 +281,8 @@
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/un-loss-and-damage-climate-fund-selects-first-five-recipient-countries</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-congress-overrides-trump-veto-to-pass-epstein-files-bill-into-law</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/lutnick-rejects-blame-over-nvidia-chip-smuggling-allegations-in-hearing</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/israel-facing-criticism-over-plans-for-3000-new-settler-homes</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/zelensky-rejects-trump-claims-on-ukraine-peace-deal-as-nonsense</loc></url>
