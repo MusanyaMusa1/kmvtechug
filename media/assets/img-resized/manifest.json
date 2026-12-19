@@ -1939,6 +1939,15 @@
   "sha1": "c29ec88c9c6458fd2427a28e680c3ad30239d0cd",
   "width": 1200
  },
+ "inquiry-finds-counter-terror-resources-could-not-have-prevented-bondi-attack": {
+  "files": [
+   "assets/img-resized/inquiry-finds-counter-terror-resources-could-not-have-prevented-bondi-attack-480.webp",
+   "assets/img-resized/inquiry-finds-counter-terror-resources-could-not-have-prevented-bondi-attack-800.webp"
+  ],
+  "height": 750,
+  "sha1": "0dbfd5816bff1aa5ed6b47de4648c6bee9b38119",
+  "width": 1280
+ },
  "iran-approves-motorcycle-licences-for-women-under-specific-police-conditions": {
   "files": [
    "assets/img-resized/iran-approves-motorcycle-licences-for-women-under-specific-police-conditions-480.webp",
@@ -3413,6 +3422,12 @@
   "height": 270,
   "sha1": "a08fc2221ef7cd1719d3fe21c7faf866aa4b4bbd",
   "width": 480
+ },
+ "olara-otunnu-urges-government-to-release-mugisha-muntu-ahead-of-christmas": {
+  "files": [],
+  "height": 680,
+  "sha1": "11cfc863543a8fe3bc73d76ae70f1361e0f40a85",
+  "width": 544
  },
  "organisation-led-by-gen-muhoozi-calls-for-suspension-of-funding-and-dealings-wit": {
   "files": [],
