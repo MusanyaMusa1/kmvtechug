@@ -17,6 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nato</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
@@ -52,13 +56,10 @@
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/global-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-congress</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/g20-summit</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
@@ -170,7 +171,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ebola</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
@@ -291,6 +291,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-plan-for-78bn-weapons-sales-to-allies-draws-fire-from-top-democrat</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/romania-accuses-russia-of-attacking-three-cargo-ships-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/museveni-pledges-law-school-for-iuiu-arua-campus-as-over-3000-graduate</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/eacop-reaches-97-percent-completion-as-initial-crude-flow-set-for-20-december</loc></url>
