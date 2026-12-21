@@ -16,7 +16,13 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/travel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
@@ -24,8 +30,6 @@
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/immigration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
@@ -86,7 +90,6 @@
   <url><loc>https://kmvtechug.app/media/topic/corruption</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/un</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arts</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
@@ -124,7 +127,6 @@
   <url><loc>https://kmvtechug.app/media/topic/data-breach</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/budget</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/spain</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/janet-museveni</loc></url>
@@ -138,7 +140,6 @@
   <url><loc>https://kmvtechug.app/media/topic/libya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/social-media</loc></url>
@@ -292,6 +293,9 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/rising-popularity-of-hiking-in-kenya-highlights-growing-safety-concerns</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-prepares-for-severe-weather-and-potential-christmas-travel-delays</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/stanford-student-charged-with-rape-returns-to-class-prompting-campus-concern</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/jordan-carries-out-its-largest-mass-execution-in-nearly-a-decade-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/maldives-cites-16th-century-documents-in-historic-claim-over-chagos-islands</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/rail-traffic-halted-on-crimean-bridge-after-new-strikes-ukraine-reports</loc></url>
