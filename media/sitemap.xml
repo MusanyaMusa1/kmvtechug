@@ -16,6 +16,10 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/balaam-barugahara</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/corruption</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/interdiction</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/local-government</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/who</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ebola</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
@@ -90,7 +94,6 @@
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/corruption</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/un</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
@@ -180,7 +183,6 @@
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/burial</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/balaam-barugahara</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/white-house</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/markets</loc></url>
@@ -222,8 +224,6 @@
   <url><loc>https://kmvtechug.app/media/topic/tourism</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/north-korea</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/anti-corruption</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/interdiction</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/local-government</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/accountability</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peru</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/brazil</loc></url>
@@ -293,6 +293,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/balaam-interdicts-over-80-officials-in-kitgum-and-agago-over-corruption-allegati</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nabakooba-suspends-all-land-evictions-nationwide-during-festive-season</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/who-chief-tedros-visits-uganda-calls-for-end-to-remaining-ebola-travel-restricti</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/thai-police-investigate-human-trafficking-after-240-foreigners-found-on-islands</loc></url>
