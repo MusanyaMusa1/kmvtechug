@@ -6,8 +6,8 @@
     "language": "en",
     "author": "King Musah Media News Desk",
     "date": "2026-12-21",
-    "breaking": false,
-    "featured": false,
+    "breaking": true,
+    "featured": true,
     "excerpt": "The Ministry of Works and Transport is conducting feasibility studies for 19 additional ferries to improve connectivity for island and lakeside communities across Uganda.",
     "image_alt": "A ferry operating on one of Uganda’s water bodies",
     "content": [
