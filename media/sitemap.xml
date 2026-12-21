@@ -17,6 +17,9 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
@@ -27,12 +30,10 @@
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kyiv</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nato</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
@@ -260,7 +261,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ucc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/amelia-earhart</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peter-ogwang</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tooro-kingdom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/coronation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/karuziika-palace</loc></url>
@@ -292,6 +292,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/rail-traffic-halted-on-crimean-bridge-after-new-strikes-ukraine-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/hezbollah-supporters-stage-mass-demonstration-in-central-beirut</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-vice-president-vance-confronts-hecklers-at-americafest-conference</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-signals-potential-deportation-of-thousands-of-somali-refugees</loc></url>
