@@ -17,8 +17,11 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/lebanon</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
@@ -47,11 +50,9 @@
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kyiv</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
@@ -294,6 +295,8 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/hezbollah-supporters-block-access-to-beirut-airport-amid-escalating-protests</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/russian-strikes-kill-at-least-14-in-ukraine-ahead-of-proposed-ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/russia-and-ukraine-step-up-bridge-attacks-ahead-of-christmas-ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/museveni-pardons-29-petty-offenders-as-festive-season-clemency-continues</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/government-plans-19-new-ferries-to-improve-water-transport</loc></url>
