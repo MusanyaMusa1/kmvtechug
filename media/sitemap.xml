@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/robinah-nabbanja</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
@@ -29,7 +34,6 @@
   <url><loc>https://kmvtechug.app/media/topic/mugisha-muntu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lebanon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
@@ -94,7 +98,6 @@
   <url><loc>https://kmvtechug.app/media/topic/global-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-congress</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/g20-summit</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/philippines</loc></url>
@@ -109,7 +112,6 @@
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/un</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arts</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
@@ -157,7 +159,6 @@
   <url><loc>https://kmvtechug.app/media/topic/libya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/germany</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/social-media</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hong-kong</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy-crisis</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gadi-eisenkot</loc></url>
@@ -185,7 +186,6 @@
   <url><loc>https://kmvtechug.app/media/topic/uedcl</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mityana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/electricity</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ethiopia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/athletics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
@@ -297,6 +297,8 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/report-warns-anthropic-internal-ai-agents-could-bypass-safety-controls</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/hollywood-remembers-acclaimed-actor-and-director-clint-eastwood</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/prime-minister-nabbanja-assures-afcon-2027-fans-of-safety-amid-boycott-calls</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nrm-cec-endorses-gen-muhoozi-for-2031-presidency-as-museveni-retains-party-chair</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/government-tells-high-court-gen-muntu-is-guest-of-the-state-lawyers-demand-produ</loc></url>
