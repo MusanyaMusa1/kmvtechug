@@ -17,13 +17,19 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/science</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/zimbabwe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/travel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
@@ -69,7 +75,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ebola</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/immigration</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
@@ -115,11 +120,8 @@
   <url><loc>https://kmvtechug.app/media/topic/opposition</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/un</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/arts</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
@@ -212,7 +214,6 @@
   <url><loc>https://kmvtechug.app/media/topic/us</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lugogo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ai</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nche</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/wildlife</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nicol-s-maduro</loc></url>
@@ -299,6 +300,9 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/nairobi-roundabout-home-to-50-churches-faces-uncertain-future</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/astronauts-encounter-difficulty-during-iss-christmas-eve-spacewalk</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/cash-demand-surges-in-canada-following-government-cyber-attack-advisory</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/zimbabwean-anti-sanctions-activist-shot-dead-in-south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/christmas-eve-storm-brings-air-travel-disruptions-and-flood-alerts-to-us-and-can</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ukrainian-troops-maintain-combat-readiness-near-sumy-front-line-bbc-reports</loc></url>

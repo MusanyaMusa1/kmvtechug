@@ -304,6 +304,15 @@
   "sha1": "ec5b2e3e25dd6914741a7a6ff89ff202bdaabdaa",
   "width": 1024
  },
+ "astronauts-encounter-difficulty-during-iss-christmas-eve-spacewalk": {
+  "files": [
+   "assets/img-resized/astronauts-encounter-difficulty-during-iss-christmas-eve-spacewalk-480.webp",
+   "assets/img-resized/astronauts-encounter-difficulty-during-iss-christmas-eve-spacewalk-800.webp"
+  ],
+  "height": 680,
+  "sha1": "9d25b9413fd5e596af136fbc7be50456eb6db055",
+  "width": 1024
+ },
  "at-least-139-dead-after-boat-capsizes-off-djibouti-coast-un-reports": {
   "files": [],
   "height": 372,
@@ -765,6 +774,15 @@
   "height": 284,
   "sha1": "844a076dc74ca5df47918a9d02b7e14329a7d4a9",
   "width": 379
+ },
+ "cash-demand-surges-in-canada-following-government-cyber-attack-advisory": {
+  "files": [
+   "assets/img-resized/cash-demand-surges-in-canada-following-government-cyber-attack-advisory-480.webp",
+   "assets/img-resized/cash-demand-surges-in-canada-following-government-cyber-attack-advisory-800.webp"
+  ],
+  "height": 683,
+  "sha1": "cd63e2d6c4b886d92216e526b74c344eeb6f26c0",
+  "width": 1024
  },
  "cashless-tolls-kampala-entebbe-expressway": {
   "files": [
