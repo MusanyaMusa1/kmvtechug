@@ -17,13 +17,16 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
@@ -105,7 +108,6 @@
   <url><loc>https://kmvtechug.app/media/topic/murder</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fred-byamukama</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/health</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/opposition</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/henry-musasizi</loc></url>
@@ -118,7 +120,6 @@
   <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
@@ -206,7 +207,6 @@
   <url><loc>https://kmvtechug.app/media/topic/nup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tooro</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/omukama</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mining</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lugogo</loc></url>
@@ -298,6 +298,8 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/belgiums-king-philippe-calls-for-end-to-political-crisis-in-christmas-address</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/at-least-19-killed-in-pakistan-funeral-suicide-bombing-reports-say</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/spacex-restricts-satellite-speeds-in-ukraine-over-drone-warfare-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ukraine-and-european-allies-call-to-extend-ceasefire-into-january</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ukraine-and-russia-enter-two-day-christmas-ceasefire-following-heavy-bombardment</loc></url>
