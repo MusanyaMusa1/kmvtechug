@@ -16,11 +16,15 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/vatican</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/science</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
@@ -31,17 +35,14 @@
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/travel</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
@@ -300,6 +301,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/pope-prays-for-christmas-peace-as-russia-ukraine-truce-holds</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nairobi-roundabout-home-to-50-churches-faces-uncertain-future</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/astronauts-encounter-difficulty-during-iss-christmas-eve-spacewalk</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/cash-demand-surges-in-canada-following-government-cyber-attack-advisory</loc></url>
