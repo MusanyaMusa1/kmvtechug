@@ -3243,6 +3243,15 @@
   "sha1": "611a6d6f39990c086a238f8f9e93391f2e7eefd2",
   "width": 299
  },
+ "nasa-shares-image-of-christmas-tree-star-cluster": {
+  "files": [
+   "assets/img-resized/nasa-shares-image-of-christmas-tree-star-cluster-480.webp",
+   "assets/img-resized/nasa-shares-image-of-christmas-tree-star-cluster-800.webp"
+  ],
+  "height": 654,
+  "sha1": "35a7eb8eb0ec2626597aa2c85365b4fa6e6f23da",
+  "width": 960
+ },
  "nation-bids-final-farewell-as-chameleones-body-leaves-kampala-for-mityana": {
   "files": [
    "assets/img-resized/nation-bids-final-farewell-as-chameleones-body-leaves-kampala-for-mityana-480.webp",
@@ -5575,6 +5584,15 @@
   "height": 369,
   "sha1": "d6461c19011d27b34e441f389c2345010b9909f8",
   "width": 542
+ },
+ "us-winter-storms-disrupt-travel-and-leave-over-200000-without-power": {
+  "files": [
+   "assets/img-resized/us-winter-storms-disrupt-travel-and-leave-over-200000-without-power-480.webp",
+   "assets/img-resized/us-winter-storms-disrupt-travel-and-leave-over-200000-without-power-800.webp"
+  ],
+  "height": 683,
+  "sha1": "4cd57dcee6331838ed8785e65722d464459aaa0f",
+  "width": 1024
  },
  "uwa-and-partners-launch-10-year-plan-to-save-ishasha-lions": {
   "files": [
