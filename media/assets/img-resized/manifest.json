@@ -868,9 +868,9 @@
    "assets/img-resized/china-warns-of-economic-fallout-over-us-semiconductor-legislation-480.webp",
    "assets/img-resized/china-warns-of-economic-fallout-over-us-semiconductor-legislation-800.webp"
   ],
-  "height": 640,
-  "sha1": "205bfda6224f969a4fdd8f4d1e10972609da2323",
-  "width": 960
+  "height": 675,
+  "sha1": "5a6a350a1081d9bd3e709c2bf817422046b658f5",
+  "width": 1200
  },
  "chinese-graduates-face-job-search-struggles-amid-economic-slowdown": {
   "files": [
@@ -4300,6 +4300,12 @@
   "height": 731,
   "sha1": "eada17a97018bca59e838096c592ebd86fb73888",
   "width": 1024
+ },
+ "russia-launches-missile-attack-on-kyiv-following-expiration-of-ceasefire": {
+  "files": [],
+  "height": 270,
+  "sha1": "35d5b7f098ad0e2fb69dbf02e2644aaeef69fef6",
+  "width": 480
  },
  "russian-strikes-cut-power-to-thousands-in-ukraine-as-kherson-ceasefire-nears-end": {
   "files": [
