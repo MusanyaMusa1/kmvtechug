@@ -16,11 +16,12 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
@@ -92,7 +93,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/immigration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
@@ -304,6 +304,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/south-african-influencer-sbahle-mpisane-found-dead-in-johannesburg</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/love-is-blind-south-africa-sparks-debate-over-lobola-traditions</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/china-warns-of-economic-fallout-over-us-semiconductor-legislation</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/russia-launches-missile-attack-on-kyiv-following-expiration-of-ceasefire</loc></url>
