@@ -16,6 +16,19 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kyiv</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/yoweri-museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entebbe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
@@ -27,20 +40,13 @@
   <url><loc>https://kmvtechug.app/media/topic/ant</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/updf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/detention</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/religion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/pope-leo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/science</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/travel</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/vatican</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
@@ -48,7 +54,6 @@
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/zimbabwe</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
@@ -58,7 +63,6 @@
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/robinah-nabbanja</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
@@ -94,7 +98,6 @@
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kyiv</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nato</loc></url>
@@ -137,9 +140,7 @@
   <url><loc>https://kmvtechug.app/media/topic/bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/morocco</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
@@ -203,7 +204,6 @@
   <url><loc>https://kmvtechug.app/media/topic/jose-chameleone</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/burial</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/white-house</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/markets</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/agriculture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/funeral</loc></url>
@@ -304,6 +304,9 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/love-is-blind-south-africa-sparks-debate-over-lobola-traditions</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/china-warns-of-economic-fallout-over-us-semiconductor-legislation</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/russia-launches-missile-attack-on-kyiv-following-expiration-of-ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/president-museveni-warns-youth-against-alcohol-drugs-in-christmas-message</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/archbishop-kazimba-urges-forgiveness-unity-and-constructive-opposition-this-chri</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/vice-president-alupo-promises-to-relay-archbishop-ssemogereres-abduction-concern</loc></url>
