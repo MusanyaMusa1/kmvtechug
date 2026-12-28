@@ -17,6 +17,8 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
@@ -43,12 +45,10 @@
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/transport</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/west-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ghana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
@@ -309,6 +309,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/organisers-detained-following-fatal-concert-crush-in-cameroon</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/zelensky-hails-operational-use-of-domestically-produced-missiles</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/trump-declines-to-sign-bill-restricting-ai-chip-exports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/bolivian-heatwave-linked-to-el-nio-claims-13-lives</loc></url>
