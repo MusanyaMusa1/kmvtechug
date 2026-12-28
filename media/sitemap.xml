@@ -17,6 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hezbollah</loc></url>
@@ -42,7 +46,6 @@
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kyiv</loc></url>
@@ -77,7 +80,6 @@
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ceasefire</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
@@ -129,7 +131,6 @@
   <url><loc>https://kmvtechug.app/media/topic/joel-ssenyonyi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/parliament</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bobi-wine</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/environment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/global-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-congress</loc></url>
@@ -163,7 +164,6 @@
   <url><loc>https://kmvtechug.app/media/topic/sheikh-kiti</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/abduction</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bombo-road</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cybersecurity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/data-breach</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/music</loc></url>
@@ -309,6 +309,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-ambassador-labels-cubas-regime-shaky-amid-military-concerns</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/hezbollah-military-commander-killed-in-israeli-air-strike-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/beirut-airport-blocked-as-hezbollah-protests-resume-after-holiday-pause</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/turkey-places-hamas-official-under-security-over-assassination-concerns-bbc-repo</loc></url>
