@@ -23,6 +23,13 @@
   <url><loc>https://kmvtechug.app/media/topic/bbc-roundup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/tanzania</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/pamoja</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/japan</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
@@ -48,7 +55,6 @@
   <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-accident</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala-masaka-highway</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/traffic-police</loc></url>
@@ -97,7 +103,6 @@
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/vatican</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
@@ -109,7 +114,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/east-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/succession</loc></url>
@@ -117,7 +121,6 @@
   <url><loc>https://kmvtechug.app/media/topic/high-court</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/peter-ogwang</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/balaam-barugahara</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/corruption</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/interdiction</loc></url>
@@ -138,7 +141,6 @@
   <url><loc>https://kmvtechug.app/media/topic/uganda-oil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hoima</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/tanzania</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/employment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-law-society</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/isaac-ssemakadde</loc></url>
@@ -172,7 +174,6 @@
   <url><loc>https://kmvtechug.app/media/topic/conflict</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/earthquake</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uk</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sheikh-kiti</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/abduction</loc></url>
@@ -322,6 +323,7 @@
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/india-bangladesh-relations-tested-following-hasinas-foiled-return-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/paris-department-store-bhv-closes-after-170-years</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/caf-president-motsepe-to-inspect-uganda-kenya-and-tanzania-in-late-january-for-a</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/japan-executes-two-death-row-inmates-including-care-home-attacker</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/singapore-charges-megaspeed-in-nvidia-chip-scandal-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ousted-prime-minister-sheikh-hasina-vows-return-to-bangladesh-reports-bbc</loc></url>
