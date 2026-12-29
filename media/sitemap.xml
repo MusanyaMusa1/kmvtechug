@@ -40,6 +40,8 @@
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/festive-season</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nrm</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/museveni</loc></url>
@@ -64,7 +66,6 @@
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-safety</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/drink-driving</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/festive-season</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lebanon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/beirut</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
@@ -77,7 +78,6 @@
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ghana</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
@@ -329,6 +329,7 @@
   <url><loc>https://kmvtechug.app/media/stories/trump-declines-to-sign-bill-restricting-ai-chip-exports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/bolivian-heatwave-linked-to-el-nio-claims-13-lives</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/student-led-movement-declares-victory-in-serbia-presidential-election</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/pregnant-woman-dies-in-stampede-at-illegal-disco-as-police-enforce-ebola-rules-i</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/nrm-cec-endorses-gen-muhoozi-for-2031-presidency-in-closed-door-meeting</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/three-killed-two-injured-in-early-morning-crash-on-kampalamasaka-highway</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-ambassador-labels-cubas-regime-shaky-amid-military-concerns</loc></url>
