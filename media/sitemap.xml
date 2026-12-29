@@ -17,6 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bangladesh</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/bbc-roundup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/japan</loc></url>
@@ -24,7 +28,6 @@
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/megaspeed</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/bangladesh</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
@@ -42,7 +45,6 @@
   <url><loc>https://kmvtechug.app/media/topic/traffic-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/middle-east</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/israel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hezbollah</loc></url>
@@ -161,7 +163,6 @@
   <url><loc>https://kmvtechug.app/media/topic/g20</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/law</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/justice</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/morocco</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-africa</loc></url>
@@ -318,6 +319,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/india-bangladesh-relations-tested-following-hasinas-foiled-return-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/paris-department-store-bhv-closes-after-170-years</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/japan-executes-two-death-row-inmates-including-care-home-attacker</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/singapore-charges-megaspeed-in-nvidia-chip-scandal-bbc-reports</loc></url>
