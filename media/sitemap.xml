@@ -17,8 +17,11 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/california</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bangladesh</loc></url>
@@ -42,7 +45,6 @@
   <url><loc>https://kmvtechug.app/media/topic/pamoja</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sports</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/japan</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/megaspeed</loc></url>
@@ -93,7 +95,6 @@
   <url><loc>https://kmvtechug.app/media/topic/europe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/entertainment</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/ghana</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/south-africa</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/culture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kyiv</loc></url>
@@ -323,6 +324,8 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/one-dead-and-five-injured-in-california-sikh-temple-shooting</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/satellite-imagery-details-impact-of-us-strike-on-havana</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-democrats-push-war-powers-measure-following-cuba-strikes</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/india-bangladesh-relations-tested-following-hasinas-foiled-return-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/paris-department-store-bhv-closes-after-170-years</loc></url>
