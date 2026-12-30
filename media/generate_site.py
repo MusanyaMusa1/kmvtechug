@@ -224,37 +224,44 @@ def ticker_block(articles, depth=""):
   <span class="ticker-label">Breaking</span>
   <div class="ticker-track">{items}{items}</div>
 </div>'''
-
-
 def footer_block(depth=""):
-    return f'''<div class="back-bar">
-  <a href="https://kmvtechug.app" class="back-link">&larr; Back to KMVTECHUG</a>
-  <div class="hub-links">
-    <a href="https://kmvtechug.app/tech/">KMVTECH</a>
-    <a href="https://kmvtechug.app/education/">KMVTECH Education</a>
-    <a href="https://kmvtechug.app/musa/">Musanya Musa</a>
-  </div>
-</div>
+    def col(title, links):
+        items = "".join(f'<a href="{href if ":" in href else depth + href}">{label}</a>' for label, href in links)
+        return f'<div class="ft-col"><h3>{title}</h3>{items}</div>'
+    columns = (
+        col("About", [("About us", "about.html"), ("Our authors", "authors.html"), ("Editorial standards", "standards.html"),
+                      ("Corrections", "corrections.html"), ("Privacy Policy", "privacy.html"), ("Terms of Service", "terms.html")])
+        + col("Connect", [("Contact us", "mailto:" + CONTACT_EMAIL), ("Send us a story", "submit.html"), ("Newsletter", "newsletter.html"),
+                          ("Editions", "editions.html"), ("Support us", "support.html"), ("Search", "search.html")])
+        + col("Sections", [("News", "category/news.html"), ("Politics", "category/politics.html"), ("Business", "category/business.html"),
+                           ("Entertainment", "category/entertainment.html"), ("Sports", "category/sports.html"),
+                           ("International", "category/international.html"), ("Topics", "topics.html")])
+        + col("Our network", [("KMVTECHUG", "https://kmvtechug.app"), ("King Musah Technologies", "https://kmvtechug.app/tech/"),
+                              ("King Musah Education", "https://kmvtechug.app/education/"), ("Musanya Musa", "https://kmvtechug.app/musa/")])
+    )
+    social = "".join(
+        f'<a href="{url}" target="_blank" rel="noopener" aria-label="{name}"><i class="fa-brands fa-{icon}"></i></a>'
+        for name, icon, url in [
+            ("Facebook", "facebook", "https://www.facebook.com/profile.php?id=100082996675651"),
+            ("X", "x-twitter", "https://x.com/KingMusahMedia"),
+            ("YouTube", "youtube", "https://www.youtube.com/@kingmusahmedia"),
+            ("Instagram", "instagram", "https://www.instagram.com/king_musah_media"),
+            ("LinkedIn", "linkedin", "https://www.linkedin.com/company/king-musah-media"),
+            ("WhatsApp", "whatsapp", "https://wa.me/message/XMUHKTZJ6633I1"),
+        ])
+    return f'''<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
 <footer>
-  <div class="footer-bottom">
-    <span>&copy; {datetime.now().year} King Musah Media. All rights reserved.</span>
-    <div class="hub-links">
-      <a href="{depth}newsletter.html">Newsletter</a>
-      <a href="{depth}about.html">About</a>
-      <a href="{depth}standards.html">Editorial standards</a>
-      <a href="{depth}corrections.html">Corrections</a>
-      <a href="{depth}topics.html">Topics</a>
-      <a href="{depth}submit.html">Send us a story</a>
-      <a href="{depth}privacy.html">Privacy Policy</a>
-      <a href="{depth}terms.html">Terms of Service</a>
-      <a href="mailto:{CONTACT_EMAIL}">Contact us</a>
+  <div class="ft-grid">
+    {columns}
+    <div class="ft-brand">
+      <strong>Follow King Musah Media:</strong>
+      <div class="ft-social">{social}</div>
+      <img src="{depth}assets/logo-kmm.jpg" alt="King Musah Media" width="110" loading="lazy"/>
+      <span>&copy; {datetime.now().year} King Musah Media</span>
     </div>
   </div>
 </footer>
 <script src="{depth}assets/js/main.js?v={ASSET_VERSION}"></script>'''
-
-
-# ---- Photos --------------------------------------------------------------------------------
 # Every photo is also saved at smaller sizes (as WebP) in assets/img-resized/, so a phone downloads a
 # picture that fits its screen instead of the full-size original. This needs the "Pillow" library; if it
 # is not installed the site still works, it just uses the original photos.
