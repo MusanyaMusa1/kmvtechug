@@ -16,6 +16,9 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/california</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
@@ -35,10 +38,8 @@
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/lubaga-cathedral</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/catholic-church</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/caf</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kenya</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tanzania</loc></url>
@@ -136,7 +137,6 @@
   <url><loc>https://kmvtechug.app/media/topic/ministry-of-health</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/immigration</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/education</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/benjamin-netanyahu</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nato</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
@@ -324,6 +324,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/urc-orders-railway-reserve-occupants-to-vacate-kampalamukono-corridor-ahead-of-a</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/one-dead-and-five-injured-in-california-sikh-temple-shooting</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/satellite-imagery-details-impact-of-us-strike-on-havana</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-democrats-push-war-powers-measure-following-cuba-strikes</loc></url>
