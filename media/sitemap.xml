@@ -17,6 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/ceasefire</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
@@ -33,7 +37,6 @@
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/california</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bangladesh</loc></url>
@@ -58,8 +61,6 @@
   <url><loc>https://kmvtechug.app/media/topic/nvidia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/megaspeed</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ukraine</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/russia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/volodymyr-zelensky</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
@@ -123,7 +124,6 @@
   <url><loc>https://kmvtechug.app/media/topic/zimbabwe</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/belgium</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/pakistan</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/artificial-intelligence</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/obituary</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/football</loc></url>
@@ -326,6 +326,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/ukraine-and-russia-begin-second-48-hour-new-year-ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-bans-chinese-automobiles-over-security-and-job-concerns-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-defends-cuba-strike-at-un-meeting-following-international-criticism</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-raid-alien-skins-fangone-camp-in-makindye-as-feud-with-king-saha-escalate</loc></url>
