@@ -16,6 +16,9 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/sudan</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
@@ -108,7 +111,6 @@
   <url><loc>https://kmvtechug.app/media/topic/lebanon</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/beirut</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/protests</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/somalia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/aviation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/transport</loc></url>
@@ -129,7 +131,6 @@
   <url><loc>https://kmvtechug.app/media/topic/science</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/travel</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/vatican</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
@@ -334,6 +335,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/al-jazeera-cameraman-killed-in-sudan-hotel-drone-strike</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/iran-responds-as-us-reportedly-considers-military-strikes-sending-oil-prices-up</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-arrest-musician-pallaso-and-10-entourage-members-at-lubiri-enkuuka-event</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/prophet-elvis-mbonye-warns-government-against-regulating-ugandan-churches</loc></url>
