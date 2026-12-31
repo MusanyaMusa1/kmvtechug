@@ -689,7 +689,7 @@ def build_article(a, articles):
 
 
 def build_category(cat_key, cat_label, articles):
-    items = [a for a in articles if a["category"] == cat_key]
+    items = [a for a in articles if a["category"] == cat_key or cat_key in (a.get("extra_categories") or [])]
     cards = "\n".join(story_card(a, depth="../") for a in items) or '<p class="empty-state" style="color:var(--text-faint)">No stories in this category yet — check back soon.</p>'
     pills = "".join(
         f'<a class="cat-pill{" active" if k == cat_key else ""}" href="{k}.html">{v}</a>'
