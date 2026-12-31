@@ -24,6 +24,8 @@
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/fashion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/havana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
@@ -45,7 +47,6 @@
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-roundup</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/france</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/agriculture</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/buganda</loc></url>
@@ -204,7 +205,6 @@
   <url><loc>https://kmvtechug.app/media/topic/hong-kong</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy-crisis</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/gadi-eisenkot</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/fashion</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/paris</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/new-york-city</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-news</loc></url>
@@ -330,6 +330,7 @@
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/ukraine-and-russia-begin-second-48-hour-new-year-ceasefire</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-bans-chinese-automobiles-over-security-and-job-concerns-bbc-reports</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/gucci-parent-company-owner-apologises-for-remarks-on-big-spenders</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/cubans-face-heightened-anxiety-following-us-strike-on-havana-shipyard</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-and-european-allies-distance-themselves-over-cuba-backlash-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-defends-cuba-strike-at-un-meeting-following-international-criticism</loc></url>
