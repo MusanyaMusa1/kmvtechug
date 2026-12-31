@@ -16,13 +16,15 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/havana</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sudan</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/enkuuka</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
@@ -46,8 +48,6 @@
   <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/business</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/fashion</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/havana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-nations</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/foreign-policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/diplomacy</loc></url>
@@ -335,6 +335,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/cubans-express-concern-over-future-following-us-airstrikes-reports-bbc</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/al-jazeera-cameraman-killed-in-sudan-hotel-drone-strike</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/iran-responds-as-us-reportedly-considers-military-strikes-sending-oil-prices-up</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-arrest-musician-pallaso-and-10-entourage-members-at-lubiri-enkuuka-event</loc></url>
