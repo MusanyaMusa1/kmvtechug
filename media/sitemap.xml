@@ -16,6 +16,10 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-saha</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/muhoozi-kainerugaba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
@@ -25,9 +29,7 @@
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/california</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
@@ -60,8 +62,6 @@
   <url><loc>https://kmvtechug.app/media/topic/defense</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/volodymyr-zelensky</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/technology</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/china</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/trade</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/weather</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/serbia</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/elections</loc></url>
@@ -326,6 +326,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-bans-chinese-automobiles-over-security-and-job-concerns-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/police-raid-alien-skins-fangone-camp-in-makindye-as-feud-with-king-saha-escalate</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/muhoozi-condemns-us-strikes-on-cuba-vows-biggest-pro-cuba-demo-and-threatens-sta</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/another-festive-season-drowning-23-year-old-godfrey-mawerere-dies-at-njeru-beach</loc></url>
