@@ -16,6 +16,11 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/uganda-oil</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/kingfisher</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/tilenga</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cnooc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
@@ -23,7 +28,6 @@
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mukono</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/crime</loc></url>
@@ -173,7 +177,6 @@
   <url><loc>https://kmvtechug.app/media/topic/moses-ali</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/graduation</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mbale</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/uganda-oil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/hoima</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/energy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/employment</loc></url>
@@ -241,8 +244,6 @@
   <url><loc>https://kmvtechug.app/media/topic/riyadh</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uhrc</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cosase</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/tilenga</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/kingfisher</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uedcl</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mityana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/electricity</loc></url>
@@ -339,6 +340,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/uganda-set-to-launch-commercial-oil-production-in-january-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kashmir-avalanche-communication-cutoff-delays-disaster-relief-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/cuba-will-overcome-obstacles-says-ral-castro-amid-trump-remarks</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-escalates-trade-disputes-with-new-tariffs-on-canadian-auto-imports</loc></url>
