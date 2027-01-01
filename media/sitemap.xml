@@ -17,7 +17,10 @@
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
@@ -28,7 +31,6 @@
   <url><loc>https://kmvtechug.app/media/topic/eacop</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/security</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/afcon-2027</loc></url>
@@ -45,7 +47,6 @@
   <url><loc>https://kmvtechug.app/media/topic/tooro-kingdom</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/unity</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/king-oyo</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/havana</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/africa-region</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/sudan</loc></url>
@@ -108,7 +109,6 @@
   <url><loc>https://kmvtechug.app/media/topic/police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/festive-season</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nrm</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/road-accident</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala-masaka-highway</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/traffic-police</loc></url>
@@ -339,6 +339,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/cuba-will-overcome-obstacles-says-ral-castro-amid-trump-remarks</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/us-escalates-trade-disputes-with-new-tariffs-on-canadian-auto-imports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/mukono-robbery-suspect-dies-after-scuffle-with-police</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uganda-sets-january-2027-date-for-official-first-oil-launch</loc></url>
