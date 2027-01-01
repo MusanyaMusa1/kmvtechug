@@ -40,7 +40,6 @@ SUPABASE_URL = "https://imvrrrpkjsixfdutcbbj.supabase.co"
 NEWSLETTER_FN_URL = SUPABASE_URL + "/functions/v1/newsletter-subscribe"
 NEWSLETTER_CONSENT_TEXT = "I agree to receive the King Musah Media newsletter by email, and I understand I can unsubscribe at any time."
 NEWSLETTER_MARKETING_TEXT = "I would also like to receive offers and announcements from King Musah Media."
-NEWSLETTER_FREE_UNTIL = "31 December 2026"
 
 # Channels. Put a link between the quotes to show that channel's card on the homepage; leave "" to hide it.
 TELEGRAM_CHANNEL_URL = ""          # e.g. "https://t.me/yourchannel"
@@ -544,7 +543,7 @@ def build_index(articles):
 <section class="submit-strip" aria-label="Newsletter">
   <div>
     <h3>Get the news in your inbox</h3>
-    <p>Choose our weekly or monthly edition, or both. It is free until 31 December 2026.</p>
+    <p>Choose our weekly or monthly edition, or both. It is free for now.</p>
   </div>
   <a class="submit-btn" href="newsletter.html">Subscribe free</a>
 </section>
@@ -1244,7 +1243,7 @@ NEWSLETTER_PAGE_BODY = r"""
 <section class="support-hero">
   <span class="sec-tag">Newsletter</span>
   <h1>The King Musah Media Newsletter</h1>
-  <p>Uganda's news, explained and delivered to your inbox. Choose the weekly edition, the monthly edition, or both. It is free until __FREE_UNTIL__.</p>
+  <p>Uganda's news, explained and delivered to your inbox. Choose the weekly edition, the monthly edition, or both. It is free for now.</p>
 </section>
 
 <div class="submit-wrap">
@@ -1272,8 +1271,8 @@ NEWSLETTER_PAGE_BODY = r"""
   </div>
 
   <div class="submit-card nl-note">
-    <h2>Free until __FREE_UNTIL__</h2>
-    <p>Our first editions are on the way. Sign up now and you will be among the first to receive them. From January 2027 the full editions become a paid subscription, and everyone keeps receiving a free headlines email. We will announce prices before then.</p>
+    <h2>Free until further notice</h2>
+    <p>Sign up now to receive the full editions at no cost. If this ever changes, we will tell you well before it does.</p>
   </div>
 
   <form class="nl-form" id="nl-form" novalidate>
@@ -1400,7 +1399,7 @@ NEWSLETTER_CONFIRM_BODY = r"""
         if (res.weekly) { editions.push('the Weekly Edition'); }
         if (res.monthly) { editions.push('the Monthly Edition'); }
         show(res.already ? 'You are already subscribed' : 'You are subscribed' + (first ? ', ' + first : '') + '!',
-             'You will receive ' + editions.join(' and ') + '. It is free until __FREE_UNTIL__.',
+             'You will receive ' + editions.join(' and ') + '. It is free for now.',
              'You can unsubscribe at any time using the link at the bottom of every email.');
       } else if (res && res.code === 'cancelled') {
         show('This subscription was cancelled', 'If you would like to subscribe again, please sign up on our newsletter page.');
@@ -1466,7 +1465,6 @@ NEWSLETTER_UNSUBSCRIBE_BODY = r"""
 
 def _newsletter_fill(body):
     return (body
-            .replace("__FREE_UNTIL__", NEWSLETTER_FREE_UNTIL)
             .replace("__CONSENT__", NEWSLETTER_CONSENT_TEXT)
             .replace("__MARKETING__", NEWSLETTER_MARKETING_TEXT)
             .replace("__FN__", json.dumps(NEWSLETTER_FN_URL))
@@ -1507,7 +1505,7 @@ def _newsletter_shell(title, description, canonical_path, body, private=False):
 def build_newsletter():
     write(os.path.join(ROOT, "newsletter.html"), _newsletter_shell(
         "Newsletter",
-        "Get the King Musah Media weekly or monthly newsletter by email. Free until " + NEWSLETTER_FREE_UNTIL + ".",
+        "Get the King Musah Media weekly or monthly newsletter by email. Free for now.",
         "newsletter", NEWSLETTER_PAGE_BODY))
 
 
