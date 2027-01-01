@@ -587,6 +587,23 @@ def build_index(articles):
     write(os.path.join(ROOT, "index.html"), html)
 
 
+def list_items_html(a):
+    """The items of a top-10 or picture story, shown after the introduction."""
+    from html import escape
+    parts = []
+    for item in a.get("list_items") or []:
+        heading, image, credit = escape(item.get("heading", "")), item.get("image", ""), escape(item.get("credit", ""))
+        block = f"<h2>{heading}</h2>" if heading else ""
+        if image:
+            block += f'<img src="../{escape(image)}" alt="{heading}" loading="lazy" style="width:100%;height:auto;border-radius:8px"/>'
+            if credit:
+                block += f"<small>Photo: {credit}</small>"
+        block += youtube_embed_html({"video_url": item.get("video_url"), "title": heading}) or ""
+        block += "".join(f"<p>{escape(line)}</p>" for line in item.get("text", "").splitlines() if line.strip())
+        parts.append(f'<section style="margin:2rem 0">{block}</section>')
+    return "\n".join(parts)
+
+
 def build_article(a, articles):
     related = [x for x in articles if x["category"] == a["category"] and x["slug"] != a["slug"]][:3]
     related_html = "\n".join(story_card(r, depth="../") for r in related) or '<p class="empty-state" style="color:var(--text-faint)">More stories coming soon.</p>'
@@ -597,6 +614,7 @@ def build_article(a, articles):
         for t in a.get("tags", [])
     )
     body_html = "\n".join(f"<p>{p}</p>" for p in a["content"])
+    body_html += list_items_html(a)
 
     lang_note = ""
     if a["language"] == "lg":
