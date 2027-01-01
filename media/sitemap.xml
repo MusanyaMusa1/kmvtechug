@@ -16,15 +16,16 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-oil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kingfisher</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/tilenga</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/cnooc</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-news</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/cuba</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/politics</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
@@ -84,7 +85,6 @@
   <url><loc>https://kmvtechug.app/media/topic/infrastructure</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/california</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/us-politics</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/military</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bangladesh</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/india</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/bbc-roundup</loc></url>
@@ -340,6 +340,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/bbc-correspondent-accesses-havana-shipyard-following-us-strikes</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uganda-set-to-launch-commercial-oil-production-in-january-2027</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/kashmir-avalanche-communication-cutoff-delays-disaster-relief-bbc-reports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/cuba-will-overcome-obstacles-says-ral-castro-amid-trump-remarks</loc></url>

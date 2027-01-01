@@ -541,6 +541,15 @@
   "sha1": "ad038049b4779394ee224238e7f3fb6cfeb24898",
   "width": 162
  },
+ "bbc-correspondent-accesses-havana-shipyard-following-us-strikes": {
+  "files": [
+   "assets/img-resized/bbc-correspondent-accesses-havana-shipyard-following-us-strikes-480.webp",
+   "assets/img-resized/bbc-correspondent-accesses-havana-shipyard-following-us-strikes-800.webp"
+  ],
+  "height": 630,
+  "sha1": "471181a43423713769be34340bf0e7cc4377ec75",
+  "width": 1200
+ },
  "bbc-investigation-highlights-paramilitary-attacks-on-hospitals-in-el-fasher-suda": {
   "files": [],
   "height": 270,
