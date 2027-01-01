@@ -16,6 +16,9 @@
   <url><loc>https://kmvtechug.app/media/corrections</loc></url>
   <url><loc>https://kmvtechug.app/media/authors</loc></url>
   <url><loc>https://kmvtechug.app/media/topics</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
+  <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/uganda-police</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/mukono</loc></url>
@@ -23,9 +26,7 @@
   <url><loc>https://kmvtechug.app/media/topic/mulago-hospital</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/first-oil</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/eacop</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/international</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/iran</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/united-states</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/donald-trump</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/world-news</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kampala</loc></url>
@@ -147,7 +148,6 @@
   <url><loc>https://kmvtechug.app/media/topic/dr-congo</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/vatican</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/nairobi</loc></url>
-  <url><loc>https://kmvtechug.app/media/topic/canada</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/banking</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/economy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/zimbabwe</loc></url>
@@ -339,6 +339,7 @@
   <url><loc>https://kmvtechug.app/media/topic/lukwago</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/policy</loc></url>
   <url><loc>https://kmvtechug.app/media/topic/kapchorwa</loc></url>
+  <url><loc>https://kmvtechug.app/media/stories/us-escalates-trade-disputes-with-new-tariffs-on-canadian-auto-imports</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/mukono-robbery-suspect-dies-after-scuffle-with-police</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/uganda-sets-january-2027-date-for-official-first-oil-launch</loc></url>
   <url><loc>https://kmvtechug.app/media/stories/trump-says-nothing-imminent-planned-against-iran-amid-tensions</loc></url>
