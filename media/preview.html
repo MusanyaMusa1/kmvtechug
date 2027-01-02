@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Homepage preview | King Musah Media</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{--red:#ff371f;--orange:#ff761a;--deep:#990701;--ink:#17202d;--muted:#687385;--line:#e8eaf0;--paper:#f6f6f7;--dark:#171b23}
+*{box-sizing:border-box}body{margin:0;font:400 16px/1.5 "DM Sans",Arial,sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}a:hover h2,a:hover h3,nav a:hover{color:var(--deep)}img{display:block;max-width:100%}
+.w{width:min(1280px,100% - 32px);margin:auto}header{border-bottom:1px solid var(--line)}.top{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:12px 0}.top>a img{width:150px;height:92px;object-fit:cover}
+form{margin-left:auto;display:flex;gap:6px}input{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;min-width:0;width:220px}button{font:700 14px "DM Sans",sans-serif;border:0;border-radius:8px;background:var(--deep);color:#fff;padding:8px 14px}
+nav{display:flex;gap:24px;overflow-x:auto;white-space:nowrap;padding:10px 0;font-size:14px;font-weight:800;border-top:1px solid var(--line)}
+h2.s{display:flex;justify-content:space-between;align-items:end;border-bottom:3px solid var(--dark);padding-bottom:8px;margin:40px 0 18px;font-size:21px}h2.s a{font-size:13px;color:var(--deep)}
+.k{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--deep)}.m{font-size:12px;color:var(--muted)}
+.ph{aspect-ratio:16/10;width:100%;object-fit:cover;border-radius:10px;background:linear-gradient(135deg,var(--deep),var(--orange))}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;margin-top:24px}.hero h2{font-size:clamp(25px,3.4vw,42px);line-height:1.1;margin:8px 0}
+.side a{display:grid;grid-template-columns:120px 1fr;gap:12px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--line)}.side h3{font-size:16px;line-height:1.25;margin:2px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.grid h3{font-size:18px;line-height:1.22;margin:6px 0}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.band a{background:var(--dark);color:#fff;border-radius:10px;padding:22px}.band h3{margin:0 0 6px}.band p{margin:0;font-size:14px;color:#c8cdd6}
+.nl{background:var(--deep);color:#fff;border-radius:10px;padding:28px;margin-top:40px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}.nl a{background:#fff;color:var(--deep);padding:11px 20px;border-radius:8px;font-weight:800}
+footer{background:var(--dark);color:#c8cdd6;margin-top:48px;padding:32px 0;font-size:14px}footer .cols a{display:block;padding:3px 0}footer b{color:#fff}
+@media(max-width:900px){.hero,.cols{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.band{grid-template-columns:1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}form{width:100%}input{flex:1}}
+</style></head><body>
+<header><div class="w"><div class="top"><a href="./"><img src="assets/logo-kmm.jpg" alt="King Musah Media"></a>
+<form action="search.html"><input name="q" type="search" placeholder="Search stories" aria-label="Search stories"><button>Search</button></form></div>
+<nav><a href="./">Home</a><a href="category/news">News</a><a href="category/politics">Politics</a><a href="category/business">Business</a><a href="category/entertainment">Entertainment</a><a href="category/sports">Sports</a><a href="category/international">International</a><a href="topics">Topics</a><a href="editions">Editions</a></nav></div></header>
+<main class="w"><div id="page"><p>Loading stories…</p></div>
+<div class="nl"><div><h2 style="margin:0">Stories worth knowing</h2><div>The weekly and monthly editions, free for now.</div></div><a href="newsletter">Subscribe</a></div></main>
+<footer><div class="w cols"><div><b>King Musah Media</b><a href="about">About us</a><a href="standards">Editorial standards</a><a href="corrections">Corrections</a></div><div><b>Connect</b><a href="submit">Send us a story</a><a href="mailto:kingmusahmedia@gmail.com">Contact the newsroom</a><a href="support">Support us</a></div><div><b>More</b><a href="privacy">Privacy</a><a href="terms">Terms</a><span id="year"></span></div></div></footer>
+<script>
+const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))
+const link = s => `stories/${encodeURIComponent(s.s)}`
+const pic = s => s.i ? `<img class="ph" src="${esc(s.i)}" alt="" loading="lazy">` : '<div class="ph"></div>'
+const date = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'})
+const card = s => `<a href="${link(s)}">${pic(s)}<div class="k">${esc(s.c)}</div><h3>${esc(s.t)}</h3><div class="m">${date(s.d)}</div></a>`
+const row = s => `<a href="${link(s)}">${pic(s)}<div><div class="k">${esc(s.c)}</div><h3>${esc(s.t)}</h3></div></a>`
+const head = (t, href) => `<h2 class="s">${t}${href ? `<a href="${href}">View all →</a>` : ''}</h2>`
+document.getElementById('year').textContent = '© ' + new Date().getFullYear()
+const get = u => fetch(u, {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json() })
+get('edition-feed.json').then(async feed => {
+  const all = feed.filter(s => s.l !== 'lg').sort((a, b) => b.d.localeCompare(a.d))
+  const used = new Set()
+  const take = (list, n) => list.filter(s => !used.has(s.s)).slice(0, n).map(s => (used.add(s.s), s))
+  const recent = all.slice(0, 40)
+  const lead = take([...recent.filter(s => s.f && s.i), ...all.filter(s => s.i)], 1)[0]
+  let html = `<div class="hero"><a href="${link(lead)}">${pic(lead)}<div class="k">${esc(lead.c)}</div><h2>${esc(lead.t)}</h2><div>${esc(lead.e)}</div><div class="m">${esc(lead.a)} · ${date(lead.d)}</div></a><div class="side">${take(all, 4).map(row).join('')}</div></div>`
+  html += head('Latest stories') + `<div class="grid">${take(all, 8).map(card).join('')}</div>`
+  html += '<div class="band"><a href="/tech/"><h3>King Musah Technologies</h3><p>Technology built around ideas.</p></a><a href="/education/"><h3>King Musah Education</h3><p>Learning opens new possibilities.</p></a><a href="mailto:kingmusahmedia@gmail.com?subject=Advertising"><h3>Advertise with us</h3><p>Reach our readers.</p></a></div>'
+  html += '<div id="videos"></div><div class="cols">'
+  for (const c of ['news','politics','business','sports','entertainment','international']) {
+    const list = take(all.filter(s => s.c === c), 3)
+    if (list.length) html += `<section class="side">${head(c[0].toUpperCase() + c.slice(1), 'category/' + c)}${list.map(row).join('')}</section>`
+  }
+  document.getElementById('page').innerHTML = html + '</div>'
+  // Videos and Shorts: the section appears only when stories carry a YouTube link.
+  try {
+    const stories = await get('data/articles.json')
+    const vids = stories.map(a => ({a, id: (String(a.video_url || '').match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/) || [])[1]}))
+      .filter(v => v.id).sort((x, y) => String(y.a.date).localeCompare(String(x.a.date))).slice(0, 4)
+    if (vids.length) document.getElementById('videos').innerHTML = head('Watch') + `<div class="grid">${vids.map(v => `<a href="stories/${encodeURIComponent(v.a.slug)}"><img class="ph" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy"><h3>▶ ${esc(v.a.title)}</h3></a>`).join('')}</div>`
+  } catch {}
+}).catch(() => { document.getElementById('page').innerHTML = '<p>Stories could not be loaded. Please refresh the page.</p>' })
+</script></body></html>
